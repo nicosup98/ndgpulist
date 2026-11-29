@@ -6,12 +6,12 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-11-28T15:05:24.979Z",
+  "scrapedAt": "2026-11-29T15:06:28.123Z",
   "count": 546,
   "entries": [
     {
       "name": "GeForce RTX 5090 D",
-      "dx12": 219,
+      "dx12": 220,
       "dx11": 362
     },
     {
@@ -177,7 +177,7 @@
     {
       "name": "GeForce RTX 4070 SUPER",
       "dx12": 110,
-      "dx11": 271
+      "dx11": 270
     },
     {
       "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
@@ -275,14 +275,14 @@
       "dx11": 258
     },
     {
-      "name": "Intel Arc Pro B70",
-      "dx12": 97,
-      "dx11": 142
-    },
-    {
       "name": "Radeon PRO W7900",
       "dx12": 97,
       "dx11": 290
+    },
+    {
+      "name": "Intel Arc Pro B70",
+      "dx12": 97,
+      "dx11": 141
     },
     {
       "name": "Radeon RX 7800 XT",
@@ -455,14 +455,14 @@
       "dx11": 169
     },
     {
-      "name": "RTX 3500 Ada Generation Laptop GPU",
-      "dx12": 83,
-      "dx11": 185
-    },
-    {
       "name": "Radeon RX 7700 XT",
       "dx12": 83,
       "dx11": 232
+    },
+    {
+      "name": "RTX 3500 Ada Generation Laptop GPU",
+      "dx12": 83,
+      "dx11": 185
     },
     {
       "name": "TITAN RTX",
@@ -490,14 +490,14 @@
       "dx11": 222
     },
     {
-      "name": "Radeon AI PRO R9700",
-      "dx12": 82,
-      "dx11": 283
-    },
-    {
       "name": "RTX PRO 2000 Blackwell Embedded GPU",
       "dx12": 82,
       "dx11": 166
+    },
+    {
+      "name": "Radeon AI PRO R9700",
+      "dx12": 82,
+      "dx11": 282
     },
     {
       "name": "Barco MXRV-7100",
@@ -599,6 +599,11 @@
       "dx11": 279
     },
     {
+      "name": "Radeon VII",
+      "dx12": 77,
+      "dx11": 103
+    },
+    {
       "name": "GeForce RTX 5060",
       "dx12": 77,
       "dx11": 199
@@ -607,11 +612,6 @@
       "name": "Radeon RX 6700 XT",
       "dx12": 77,
       "dx11": 172
-    },
-    {
-      "name": "Radeon VII",
-      "dx12": 77,
-      "dx11": 103
     },
     {
       "name": "Intel Arc Pro B60",
@@ -879,7 +879,7 @@
     },
     {
       "name": "Radeon RX 6800M",
-      "dx12": 65,
+      "dx12": 66,
       "dx11": 129
     },
     {
@@ -923,14 +923,14 @@
       "dx11": 151
     },
     {
-      "name": "GeForce RTX 5050",
-      "dx12": 65,
-      "dx11": 152
-    },
-    {
       "name": "Intel Arc A580",
       "dx12": 65,
       "dx11": 72
+    },
+    {
+      "name": "GeForce RTX 5050",
+      "dx12": 65,
+      "dx11": 152
     },
     {
       "name": "Radeon RX 7600M XT",
@@ -1106,14 +1106,14 @@
       "dx11": 121
     },
     {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 249
+    },
+    {
       "name": "GeForce RTX 3060 Laptop GPU",
       "dx12": 58,
       "dx11": 109
-    },
-    {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 250
     },
     {
       "name": "Radeon RX 6700S",
@@ -1161,11 +1161,6 @@
       "dx11": 164
     },
     {
-      "name": "Radeon RX 9060 XT 8GB",
-      "dx12": 56,
-      "dx11": 186
-    },
-    {
       "name": "Radeon RX 7600",
       "dx12": 56,
       "dx11": 172
@@ -1174,6 +1169,11 @@
       "name": "RTX A3000 Laptop GPU",
       "dx12": 56,
       "dx11": 102
+    },
+    {
+      "name": "Radeon RX 9060 XT 8GB",
+      "dx12": 56,
+      "dx11": 186
     },
     {
       "name": "Quadro RTX 5000 (Mobile)",
@@ -1285,14 +1285,14 @@
       "dx11": 63
     },
     {
-      "name": "Quadro P6000",
-      "dx12": 52,
-      "dx11": 130
-    },
-    {
       "name": "Quadro RTX 4000",
       "dx12": 52,
       "dx11": 127
+    },
+    {
+      "name": "Quadro P6000",
+      "dx12": 52,
+      "dx11": 130
     },
     {
       "name": "RTX A2000 8GB Laptop GPU",
@@ -1462,7 +1462,7 @@
     {
       "name": "Intel Arc B390 GPU",
       "dx12": 48,
-      "dx11": 71
+      "dx11": 70
     },
     {
       "name": "Radeon R9 Fury + Fury X",
@@ -1560,11 +1560,6 @@
       "dx11": 101
     },
     {
-      "name": "Intel Arc B370 GPU",
-      "dx12": 45,
-      "dx11": 65
-    },
-    {
       "name": "Intel Arc B390 GPU RI",
       "dx12": 45,
       "dx11": 73
@@ -1578,6 +1573,11 @@
       "name": "Radeon PRO W7500",
       "dx12": 45,
       "dx11": 125
+    },
+    {
+      "name": "Intel Arc B370 GPU",
+      "dx12": 45,
+      "dx11": 65
     },
     {
       "name": "L4-8Q",
@@ -1594,13 +1594,13 @@
       "dx11": 101
     },
     {
-      "name": "Radeon Pro W5500X",
-      "dx12": 45
-    },
-    {
       "name": "GeForce RTX 2070 with Max-Q Design",
       "dx12": 45,
       "dx11": 97
+    },
+    {
+      "name": "Radeon Pro W5500X",
+      "dx12": 45
     },
     {
       "name": "Radeon RX 9060",
@@ -1743,8 +1743,8 @@
     },
     {
       "name": "Radeon Pro 5600M",
-      "dx12": 41,
-      "dx11": 59
+      "dx12": 40,
+      "dx11": 60
     },
     {
       "name": "Tesla M40",
@@ -2075,7 +2075,7 @@
     },
     {
       "name": "GeForce GTX 1650 Ti",
-      "dx12": 34,
+      "dx12": 33,
       "dx11": 61
     },
     {
@@ -2207,14 +2207,14 @@
       "dx12": 31
     },
     {
-      "name": "Radeon RX 9050",
-      "dx12": 31,
-      "dx11": 111
-    },
-    {
       "name": "GeForce GTX 980M",
       "dx12": 31,
       "dx11": 57
+    },
+    {
+      "name": "Radeon RX 9050",
+      "dx12": 31,
+      "dx11": 111
     },
     {
       "name": "AMD Ryzen Z1 Extreme",
@@ -2340,14 +2340,14 @@
       "dx12": 29
     },
     {
-      "name": "Radeon 780M",
-      "dx12": 29,
-      "dx11": 65
-    },
-    {
       "name": "Quadro T1000",
       "dx12": 29,
       "dx11": 47
+    },
+    {
+      "name": "Radeon 780M",
+      "dx12": 29,
+      "dx11": 65
     },
     {
       "name": "T550 Laptop GPU",
