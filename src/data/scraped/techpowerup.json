@@ -6,7 +6,7 @@
     "https://raw.githubusercontent.com/voidful/gpu-info-api/gpu-data/gpu.json"
   ],
   "unit": "Rendimiento Relativo (%) (RTX 4090 = 100%) y Shaders/TMUs/ROPs",
-  "scrapedAt": "2026-11-29T15:06:39.676Z",
+  "scrapedAt": "2026-11-30T18:26:40.115Z",
   "count": 108,
   "entries": [
     {
@@ -235,7 +235,7 @@
       "rops": 112,
       "shadersTmusRops": "6144 / 192 / 112",
       "relativePerformancePct": 53.5,
-      "launchDate": "2022-10-21 00:00:00"
+      "launchDate": "2021"
     },
     {
       "name": "GeForce RTX 3070",
