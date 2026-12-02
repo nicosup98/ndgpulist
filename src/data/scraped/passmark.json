@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-11-30T18:26:29.677Z",
+  "scrapedAt": "2026-12-02T01:17:41.025Z",
   "count": 546,
   "entries": [
     {
@@ -116,8 +116,8 @@
     },
     {
       "name": "RTX PRO 5000 Blackwell",
-      "dx12": 116,
-      "dx11": 306
+      "dx12": 117,
+      "dx11": 307
     },
     {
       "name": "GeForce RTX 5080 Laptop GPU",
@@ -205,14 +205,14 @@
       "dx11": 218
     },
     {
+      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "dx12": 109,
+      "dx11": 287
+    },
+    {
       "name": "RTX 5000 Ada Generation Embedded GPU",
       "dx12": 109,
       "dx11": 212
-    },
-    {
-      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
-      "dx12": 108,
-      "dx11": 287
     },
     {
       "name": "GeForce RTX 4090 Laptop GPU",
@@ -422,7 +422,7 @@
     {
       "name": "Radeon PRO W6800",
       "dx12": 85,
-      "dx11": 203
+      "dx11": 205
     },
     {
       "name": "GeForce RTX 4070 Laptop GPU",
@@ -445,14 +445,14 @@
       "dx11": 183
     },
     {
-      "name": "RTX A5500 Laptop GPU",
-      "dx12": 84,
-      "dx11": 131
-    },
-    {
       "name": "RTX 4000 SFF Ada Generation",
       "dx12": 84,
       "dx11": 169
+    },
+    {
+      "name": "RTX A5500 Laptop GPU",
+      "dx12": 84,
+      "dx11": 131
     },
     {
       "name": "Radeon RX 7700 XT",
@@ -534,14 +534,14 @@
       "dx11": 171
     },
     {
-      "name": "GeForce RTX 5060 Ti 8GB",
-      "dx12": 80,
-      "dx11": 220
-    },
-    {
       "name": "RTX 3000 Ada Generation Laptop GPU",
       "dx12": 80,
       "dx11": 140
+    },
+    {
+      "name": "GeForce RTX 5060 Ti 8GB",
+      "dx12": 80,
+      "dx11": 220
     },
     {
       "name": "TURZX Display",
@@ -709,14 +709,14 @@
       "dx11": 276
     },
     {
-      "name": "RTX 2000 Ada Generation",
-      "dx12": 72,
-      "dx11": 138
-    },
-    {
       "name": "RTX PRO 1000 Blackwell Generation Laptop GPU",
       "dx12": 72,
       "dx11": 115
+    },
+    {
+      "name": "RTX 2000 Ada Generation",
+      "dx12": 72,
+      "dx11": 138
     },
     {
       "name": "Radeon Pro Vega 64",
@@ -744,14 +744,14 @@
       "dx11": 145
     },
     {
-      "name": "GeForce RTX 3070 Ti Laptop GPU",
-      "dx12": 71,
-      "dx11": 150
-    },
-    {
       "name": "Intel Arc B570",
       "dx12": 71,
       "dx11": 110
+    },
+    {
+      "name": "GeForce RTX 3070 Ti Laptop GPU",
+      "dx12": 71,
+      "dx11": 150
     },
     {
       "name": "Radeon 8050S",
@@ -819,14 +819,14 @@
       "dx11": 136
     },
     {
+      "name": "Radeon RX 5700 XT 50th Anniversary",
+      "dx12": 68,
+      "dx11": 115
+    },
+    {
       "name": "RTX 2000E Ada Generation",
       "dx12": 67,
       "dx11": 117
-    },
-    {
-      "name": "Radeon RX 5700 XT 50th Anniversary",
-      "dx12": 67,
-      "dx11": 115
     },
     {
       "name": "Radeon RX 7600 XT",
@@ -928,14 +928,14 @@
       "dx11": 72
     },
     {
-      "name": "GeForce RTX 5050",
-      "dx12": 65,
-      "dx11": 152
-    },
-    {
       "name": "Radeon RX 7600M XT",
       "dx12": 65,
       "dx11": 138
+    },
+    {
+      "name": "GeForce RTX 5050",
+      "dx12": 65,
+      "dx11": 152
     },
     {
       "name": "Radeon PRO W7600",
@@ -1081,14 +1081,14 @@
       "dx11": 83
     },
     {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 249
-    },
-    {
       "name": "OrayIddDriver Device",
       "dx12": 58,
       "dx11": 139
+    },
+    {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 249
     },
     {
       "name": "Radeon RX 9060 XT 16GB",
@@ -1171,14 +1171,14 @@
       "dx11": 102
     },
     {
-      "name": "Radeon RX 9060 XT 8GB",
-      "dx12": 56,
-      "dx11": 186
-    },
-    {
       "name": "Quadro RTX 5000 (Mobile)",
       "dx12": 56,
       "dx11": 121
+    },
+    {
+      "name": "Radeon RX 9060 XT 8GB",
+      "dx12": 56,
+      "dx11": 186
     },
     {
       "name": "MrIdd Device",
@@ -1452,7 +1452,7 @@
     {
       "name": "GeForce RTX 2070 Super with Max-Q Design",
       "dx12": 48,
-      "dx11": 109
+      "dx11": 110
     },
     {
       "name": "Tesla V100-PCIE-16GB",
@@ -1462,7 +1462,7 @@
     {
       "name": "Intel Arc B390 GPU",
       "dx12": 48,
-      "dx11": 71
+      "dx11": 70
     },
     {
       "name": "Radeon R9 Fury + Fury X",
@@ -1967,11 +1967,11 @@
       "dx11": 92
     },
     {
-      "name": "NVIDIA A40-4Q",
+      "name": "Intel Arc A380",
       "dx12": 35
     },
     {
-      "name": "Intel Arc A380",
+      "name": "NVIDIA A40-4Q",
       "dx12": 35
     },
     {
@@ -2217,11 +2217,6 @@
       "dx11": 60
     },
     {
-      "name": "Radeon RX 9050",
-      "dx12": 31,
-      "dx11": 111
-    },
-    {
       "name": "Radeon PRO W6400",
       "dx12": 31,
       "dx11": 71
@@ -2282,6 +2277,11 @@
       "dx11": 67
     },
     {
+      "name": "Radeon RX 9050",
+      "dx12": 30,
+      "dx11": 111
+    },
+    {
       "name": "L40-6Q",
       "dx12": 30,
       "dx11": 50
@@ -2340,6 +2340,10 @@
       "dx12": 29
     },
     {
+      "name": "T550 Laptop GPU",
+      "dx12": 29
+    },
+    {
       "name": "Quadro T1000",
       "dx12": 29,
       "dx11": 47
@@ -2348,10 +2352,6 @@
       "name": "Radeon 780M",
       "dx12": 29,
       "dx11": 65
-    },
-    {
-      "name": "T550 Laptop GPU",
-      "dx12": 29
     },
     {
       "name": "Quadro M5000M",
