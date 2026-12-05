@@ -24,11 +24,11 @@
       "passmarkDX11": 340
     },
     "vastai": {
-      "dlperf": 199.1,
-      "hourlyRateUSD": 0.65,
-      "dlperfPerDollar": 307.6,
+      "dlperf": 215.3,
+      "hourlyRateUSD": 0.79,
+      "dlperfPerDollar": 273.5,
       "availableOffers": 2,
-      "verifiedFlops": 109.1
+      "verifiedFlops": 120.6
     },
     "rawSourceSynced": true,
     "launchDate": "2025-01-30 00:00:00",
@@ -62,7 +62,7 @@
           "fps": 64.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%205090",
@@ -105,10 +105,10 @@
     },
     "vastai": {
       "dlperf": 83.8,
-      "hourlyRateUSD": 0.27,
-      "dlperfPerDollar": 311.5,
+      "hourlyRateUSD": 0.34,
+      "dlperfPerDollar": 249.6,
       "availableOffers": 1,
-      "verifiedFlops": 53.9
+      "verifiedFlops": 53.7
     },
     "rawSourceSynced": true,
     "launchDate": "2025-01-30 00:00:00",
@@ -142,7 +142,7 @@
           "fps": 42.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%205080",
@@ -683,7 +683,7 @@
           "fps": 36.7
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%205070%20Ti",
@@ -727,7 +727,7 @@
     "vastai": {
       "dlperf": 49.8,
       "hourlyRateUSD": 0.4,
-      "dlperfPerDollar": 123.3,
+      "dlperfPerDollar": 123.1,
       "availableOffers": 1,
       "verifiedFlops": 30.4
     },
@@ -763,7 +763,7 @@
           "fps": 22.7
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%205070",
@@ -805,9 +805,9 @@
       "passmarkDX11": 322
     },
     "vastai": {
-      "dlperf": 111.6,
-      "hourlyRateUSD": 0.61,
-      "dlperfPerDollar": 183.8,
+      "dlperf": 111.5,
+      "hourlyRateUSD": 0.8,
+      "dlperfPerDollar": 138.7,
       "availableOffers": 4,
       "verifiedFlops": 83
     },
@@ -843,7 +843,7 @@
           "fps": 52.2
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204090",
@@ -923,7 +923,7 @@
           "fps": 38.5
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204080%20SUPER",
@@ -960,8 +960,8 @@
     },
     "vastai": {
       "dlperf": 53.1,
-      "hourlyRateUSD": 0.21,
-      "dlperfPerDollar": 257.9,
+      "hourlyRateUSD": 0.2,
+      "dlperfPerDollar": 259.6,
       "availableOffers": 1,
       "verifiedFlops": 48.3
     },
@@ -997,7 +997,7 @@
           "fps": 37.4
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204080",
@@ -1077,7 +1077,7 @@
           "fps": 32.2
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204070%20Ti%20SUPER",
@@ -1113,11 +1113,11 @@
       "passmarkDX11": 287
     },
     "vastai": {
-      "dlperf": 35.9,
-      "hourlyRateUSD": 0.16,
-      "dlperfPerDollar": 221.1,
+      "dlperf": 35.6,
+      "hourlyRateUSD": 0.14,
+      "dlperfPerDollar": 251.7,
       "availableOffers": 1,
-      "verifiedFlops": 38.9
+      "verifiedFlops": 38.2
     },
     "rawSourceSynced": true,
     "launchDate": "2023-01-05 00:00:00",
@@ -1151,7 +1151,7 @@
           "fps": 23.9
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204070%20Ti",
@@ -1231,7 +1231,7 @@
           "fps": 22.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204070%20SUPER",
@@ -1268,10 +1268,10 @@
     },
     "vastai": {
       "dlperf": 33.7,
-      "hourlyRateUSD": 0.22,
-      "dlperfPerDollar": 152,
+      "hourlyRateUSD": 0.17,
+      "dlperfPerDollar": 199.8,
       "availableOffers": 1,
-      "verifiedFlops": 29.3
+      "verifiedFlops": 29.5
     },
     "rawSourceSynced": true,
     "tomshardware": {
@@ -1304,7 +1304,7 @@
           "fps": 19.3
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204070",
@@ -1384,7 +1384,7 @@
           "fps": 16.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204060%20Ti%2016GB",
@@ -1462,7 +1462,7 @@
           "fps": 8.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204060%20Ti%208GB",
@@ -1535,7 +1535,7 @@
           "fps": 6.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204060",
@@ -1577,11 +1577,11 @@
       "passmarkDX11": 237
     },
     "vastai": {
-      "dlperf": 46.4,
-      "hourlyRateUSD": 0.34,
-      "dlperfPerDollar": 138.1,
+      "dlperf": 46.2,
+      "hourlyRateUSD": 0.27,
+      "dlperfPerDollar": 171.8,
       "availableOffers": 1,
-      "verifiedFlops": 36.6
+      "verifiedFlops": 36.4
     },
     "rawSourceSynced": true,
     "launchDate": "2022-03-29 00:00:00",
@@ -1615,7 +1615,7 @@
           "fps": 29.4
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203090%20Ti",
@@ -1658,10 +1658,10 @@
     },
     "vastai": {
       "dlperf": 44.4,
-      "hourlyRateUSD": 0.22,
-      "dlperfPerDollar": 205.1,
+      "hourlyRateUSD": 0.38,
+      "dlperfPerDollar": 117.4,
       "availableOffers": 1,
-      "verifiedFlops": 35.3
+      "verifiedFlops": 35.8
     },
     "rawSourceSynced": true,
     "launchDate": "2020-09-24 00:00:00",
@@ -1695,7 +1695,7 @@
           "fps": 26.3
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203090",
@@ -1737,11 +1737,11 @@
       "passmarkDX11": 221
     },
     "vastai": {
-      "dlperf": 34,
-      "hourlyRateUSD": 0.16,
-      "dlperfPerDollar": 209.4,
+      "dlperf": 34.5,
+      "hourlyRateUSD": 0.18,
+      "dlperfPerDollar": 196.6,
       "availableOffers": 1,
-      "verifiedFlops": 34.4
+      "verifiedFlops": 35.1
     },
     "rawSourceSynced": true,
     "launchDate": "2021-06-03 00:00:00",
@@ -1775,7 +1775,7 @@
           "fps": 18
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203080%20Ti",
@@ -1817,11 +1817,11 @@
       "passmarkDX11": 207
     },
     "vastai": {
-      "dlperf": 26.7,
-      "hourlyRateUSD": 0.2,
-      "dlperfPerDollar": 132,
+      "dlperf": 27,
+      "hourlyRateUSD": 0.19,
+      "dlperfPerDollar": 138.9,
       "availableOffers": 1,
-      "verifiedFlops": 29.7
+      "verifiedFlops": 29.2
     },
     "rawSourceSynced": true,
     "launchDate": "2020-09-17 00:00:00",
@@ -1855,7 +1855,7 @@
           "fps": 13.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203080",
@@ -1935,7 +1935,7 @@
           "fps": 8.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203070%20Ti",
@@ -2015,7 +2015,7 @@
           "fps": 8.3
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203070",
@@ -2095,7 +2095,7 @@
           "fps": 7.4
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203060%20Ti",
@@ -2175,7 +2175,7 @@
           "fps": 9.5
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203060%2012GB",
@@ -2349,7 +2349,7 @@
           "fps": 27.3
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%207900%20XTX",
@@ -2427,7 +2427,7 @@
           "fps": 23.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%207900%20XT",
@@ -2551,7 +2551,7 @@
           "fps": 15.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%207800%20XT",
@@ -2629,7 +2629,7 @@
           "fps": 9.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%207700%20XT",
@@ -2707,7 +2707,7 @@
           "fps": 8.5
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%207600%20XT",
@@ -2785,7 +2785,7 @@
           "fps": 4.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%207600",
@@ -2863,7 +2863,7 @@
           "fps": 15.6
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206950%20XT",
@@ -2941,7 +2941,7 @@
           "fps": 14.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206800%20XT",
@@ -2979,7 +2979,7 @@
     "benchmarks": {
       "geekbenchOpenCL": 145264,
       "geekbenchVulkan": 154592,
-      "passmarkDX12": 90,
+      "passmarkDX12": 89,
       "passmarkDX11": 211
     },
     "vastai": {
@@ -2991,7 +2991,7 @@
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206800",
-      "relativePerformancePct": 55.2,
+      "relativePerformancePct": 55.5,
       "tmus": 120,
       "rops": 112,
       "shadersTmusRops": "3840 / 120 / 112",
@@ -3065,7 +3065,7 @@
           "fps": 8.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206750%20XT",
@@ -3143,7 +3143,7 @@
           "fps": 7.9
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206700%20XT",
@@ -3221,7 +3221,7 @@
           "fps": 3.4
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206600%20XT",
@@ -3299,7 +3299,7 @@
           "fps": 3.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206600",
@@ -3423,7 +3423,7 @@
           "fps": 3.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Intel%20Arc%20B580",
@@ -3501,7 +3501,7 @@
           "fps": 3.3
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Intel%20Arc%20B570",
@@ -3673,7 +3673,7 @@
           "fps": 20.6
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%205060%20Ti%2016GB",
@@ -3753,7 +3753,7 @@
           "fps": 6.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%205060",
@@ -3833,11 +3833,11 @@
           "fps": 6.2
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%205050",
-      "relativePerformancePct": 37.5,
+      "relativePerformancePct": 37.1,
       "tmus": 80,
       "rops": 64,
       "shadersTmusRops": "2560 / 80 / 64",
@@ -4758,7 +4758,7 @@
           "fps": 15.1
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206900%20XT",
@@ -4955,7 +4955,7 @@
           "fps": 3.4
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=Radeon%20RX%206650%20XT",
@@ -5496,7 +5496,7 @@
           "fps": 19.3
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%204070%20GDDR6",
@@ -5622,7 +5622,7 @@
           "fps": 13.8
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203080%2012GB",
@@ -5702,7 +5702,7 @@
           "fps": 7.4
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203060%20Ti%20GDDR6X",
@@ -5820,7 +5820,7 @@
           "fps": 4.5
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203050%208GB",
@@ -5891,7 +5891,7 @@
           "fps": 4.5
         }
       },
-      "scrapedAt": "2026-12-04T14:22:06.641Z"
+      "scrapedAt": "2026-12-05T15:15:41.135Z"
     },
     "techpowerup": {
       "url": "https://www.techpowerup.com/gpu-specs/?q=GeForce%20RTX%203050%208GB%20(GA106%20OEM)",

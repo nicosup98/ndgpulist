@@ -6,13 +6,13 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-04T14:22:00.386Z",
+  "scrapedAt": "2026-12-05T15:15:33.665Z",
   "count": 547,
   "entries": [
     {
       "name": "GeForce RTX 5090 D",
-      "dx12": 220,
-      "dx11": 362
+      "dx12": 221,
+      "dx11": 361
     },
     {
       "name": "RTX PRO 4000 Blackwell Embedded GPU",
@@ -120,14 +120,14 @@
       "dx11": 307
     },
     {
-      "name": "GeForce RTX 4070 Ti",
-      "dx12": 116,
-      "dx11": 287
-    },
-    {
       "name": "GeForce RTX 5080 Laptop GPU",
       "dx12": 116,
       "dx11": 253
+    },
+    {
+      "name": "GeForce RTX 4070 Ti",
+      "dx12": 116,
+      "dx11": 287
     },
     {
       "name": "Radeon RX 6950 XT",
@@ -361,7 +361,7 @@
     },
     {
       "name": "Radeon RX 6800",
-      "dx12": 90,
+      "dx12": 89,
       "dx11": 211
     },
     {
@@ -475,14 +475,14 @@
       "dx11": 229
     },
     {
-      "name": "GeForce RTX 2080 Ti",
-      "dx12": 83,
-      "dx11": 193
-    },
-    {
       "name": "RTX PRO 2000 Blackwell",
       "dx12": 83,
       "dx11": 170
+    },
+    {
+      "name": "GeForce RTX 2080 Ti",
+      "dx12": 83,
+      "dx11": 193
     },
     {
       "name": "JZFSDisplayDriver Device",
@@ -502,7 +502,7 @@
     {
       "name": "Barco MXRV-7100",
       "dx12": 81,
-      "dx11": 134
+      "dx11": 133
     },
     {
       "name": "Radeon RX 6750 XT",
@@ -824,11 +824,6 @@
       "dx11": 115
     },
     {
-      "name": "RTX 2000E Ada Generation",
-      "dx12": 67,
-      "dx11": 117
-    },
-    {
       "name": "Radeon RX 7600 XT",
       "dx12": 67,
       "dx11": 168
@@ -847,6 +842,11 @@
       "name": "Radeon RX 7600S",
       "dx12": 67,
       "dx11": 140
+    },
+    {
+      "name": "RTX 2000E Ada Generation",
+      "dx12": 67,
+      "dx11": 117
     },
     {
       "name": "RTX PRO 500 Blackwell Generation Laptop GPU",
@@ -883,14 +883,14 @@
       "dx11": 129
     },
     {
-      "name": "Quadro RTX 6000",
-      "dx12": 65,
-      "dx11": 172
-    },
-    {
       "name": "Radeon RX 6800S",
       "dx12": 65,
       "dx11": 137
+    },
+    {
+      "name": "Quadro RTX 6000",
+      "dx12": 65,
+      "dx11": 172
     },
     {
       "name": "Intel Arc Pro B50",
@@ -1096,9 +1096,9 @@
       "dx11": 86
     },
     {
-      "name": "Quadro RTX 5000",
+      "name": "Radeon RX 9070 GRE",
       "dx12": 58,
-      "dx11": 141
+      "dx11": 249
     },
     {
       "name": "Radeon RX 6600S",
@@ -1106,9 +1106,9 @@
       "dx11": 121
     },
     {
-      "name": "Radeon RX 9070 GRE",
+      "name": "Quadro RTX 5000",
       "dx12": 58,
-      "dx11": 249
+      "dx11": 141
     },
     {
       "name": "GeForce RTX 3060 Laptop GPU",
@@ -1171,14 +1171,14 @@
       "dx11": 102
     },
     {
-      "name": "Quadro RTX 5000 (Mobile)",
-      "dx12": 56,
-      "dx11": 121
-    },
-    {
       "name": "Radeon RX 9060 XT 8GB",
       "dx12": 56,
       "dx11": 186
+    },
+    {
+      "name": "Quadro RTX 5000 (Mobile)",
+      "dx12": 56,
+      "dx11": 121
     },
     {
       "name": "MrIdd Device",
@@ -1280,14 +1280,14 @@
       "dx11": 107
     },
     {
-      "name": "RTX A1000 6GB Laptop GPU",
-      "dx12": 52,
-      "dx11": 63
-    },
-    {
       "name": "Quadro RTX 4000",
       "dx12": 52,
       "dx11": 127
+    },
+    {
+      "name": "RTX A1000 6GB Laptop GPU",
+      "dx12": 52,
+      "dx11": 63
     },
     {
       "name": "Quadro P6000",
@@ -1545,14 +1545,14 @@
       "dx11": 49
     },
     {
+      "name": "Radeon PRO W7500",
+      "dx12": 46,
+      "dx11": 125
+    },
+    {
       "name": "Radeon RX 5600",
       "dx12": 46,
       "dx11": 85
-    },
-    {
-      "name": "Radeon PRO W7500",
-      "dx12": 45,
-      "dx11": 125
     },
     {
       "name": "Radeon RX 590",
@@ -2320,14 +2320,14 @@
       "dx11": 53
     },
     {
-      "name": "GRID P40-24Q",
-      "dx12": 30,
-      "dx11": 64
-    },
-    {
       "name": "GeForce GTX 1650 with Max-Q Design",
       "dx12": 30,
       "dx11": 48
+    },
+    {
+      "name": "GRID P40-24Q",
+      "dx12": 30,
+      "dx11": 64
     },
     {
       "name": "Radeon Ryzen 7 6800HS",
@@ -2523,11 +2523,11 @@
       "dx11": 52
     },
     {
-      "name": "Radeon 760M",
+      "name": "Radeon Ryzen 9 PRO 6950H",
       "dx11": 52
     },
     {
-      "name": "Radeon Ryzen 9 PRO 6950H",
+      "name": "Radeon 760M",
       "dx11": 52
     },
     {
