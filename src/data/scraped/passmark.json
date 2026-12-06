@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-05T15:15:33.665Z",
+  "scrapedAt": "2026-12-06T15:17:29.663Z",
   "count": 547,
   "entries": [
     {
@@ -216,7 +216,7 @@
     },
     {
       "name": "GeForce RTX 4090 Laptop GPU",
-      "dx12": 106,
+      "dx12": 107,
       "dx11": 257
     },
     {
@@ -312,7 +312,7 @@
     {
       "name": "RTX 4000 Ada Generation",
       "dx12": 93,
-      "dx11": 203
+      "dx11": 202
     },
     {
       "name": "RTX PRO 4000 Blackwell",
@@ -460,14 +460,14 @@
       "dx11": 232
     },
     {
-      "name": "RTX 3500 Ada Generation Laptop GPU",
-      "dx12": 83,
-      "dx11": 185
-    },
-    {
       "name": "TITAN RTX",
       "dx12": 83,
       "dx11": 187
+    },
+    {
+      "name": "RTX 3500 Ada Generation Laptop GPU",
+      "dx12": 83,
+      "dx11": 185
     },
     {
       "name": "RTX 3500 Ada Generation Embedded GPU",
@@ -550,7 +550,7 @@
     },
     {
       "name": "GeForce RTX 5060 Ti 8GB",
-      "dx12": 80,
+      "dx12": 79,
       "dx11": 220
     },
     {
@@ -616,7 +616,7 @@
     {
       "name": "Intel Arc Pro B60",
       "dx12": 76,
-      "dx11": 121
+      "dx11": 120
     },
     {
       "name": "Radeon PRO W7700",
@@ -1540,14 +1540,14 @@
       "dx11": 89
     },
     {
-      "name": "Radeon Pro Duo",
-      "dx12": 46,
-      "dx11": 49
-    },
-    {
       "name": "Radeon PRO W7500",
       "dx12": 46,
       "dx11": 125
+    },
+    {
+      "name": "Radeon Pro Duo",
+      "dx12": 46,
+      "dx11": 49
     },
     {
       "name": "Radeon RX 5600",
@@ -1653,14 +1653,14 @@
       "dx11": 77
     },
     {
-      "name": "Radeon R9 Fury",
-      "dx12": 43,
-      "dx11": 57
-    },
-    {
       "name": "Radeon RX 580",
       "dx12": 43,
       "dx11": 60
+    },
+    {
+      "name": "Radeon R9 Fury",
+      "dx12": 43,
+      "dx11": 57
     },
     {
       "name": "Quadro P5200",
@@ -1890,7 +1890,7 @@
     {
       "name": "GeForce GTX 1070 with Max-Q Design",
       "dx12": 37,
-      "dx11": 83
+      "dx11": 84
     },
     {
       "name": "Quadro M5000",
@@ -2211,6 +2211,11 @@
       "dx12": 31
     },
     {
+      "name": "Radeon RX 9050",
+      "dx12": 31,
+      "dx11": 111
+    },
+    {
       "name": "GeForce GTX 980M",
       "dx12": 31,
       "dx11": 57
@@ -2226,13 +2231,13 @@
       "dx11": 71
     },
     {
-      "name": "Tesla K40c",
-      "dx12": 31
-    },
-    {
       "name": "GeForce GTX 1060 with Max-Q Design",
       "dx12": 31,
       "dx11": 59
+    },
+    {
+      "name": "Tesla K40c",
+      "dx12": 31
     },
     {
       "name": "Intel Arc Pro 140T GPU",
@@ -2279,11 +2284,6 @@
       "name": "A40-3Q",
       "dx12": 30,
       "dx11": 67
-    },
-    {
-      "name": "Radeon RX 9050",
-      "dx12": 30,
-      "dx11": 111
     },
     {
       "name": "L40-6Q",
@@ -2363,14 +2363,14 @@
       "dx11": 54
     },
     {
-      "name": "CMP 30HX",
-      "dx12": 29,
-      "dx11": 81
-    },
-    {
       "name": "P106-100",
       "dx12": 29,
       "dx11": 65
+    },
+    {
+      "name": "CMP 30HX",
+      "dx12": 29,
+      "dx11": 81
     },
     {
       "name": "Tesla V100-PCIE-32GB",
