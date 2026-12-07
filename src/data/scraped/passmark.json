@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-06T15:17:29.663Z",
+  "scrapedAt": "2026-12-07T18:31:49.098Z",
   "count": 547,
   "entries": [
     {
@@ -152,7 +152,7 @@
     {
       "name": "RTX 5000 Ada Generation",
       "dx12": 112,
-      "dx11": 273
+      "dx11": 271
     },
     {
       "name": "Radeon RX 7900 XT",
@@ -445,14 +445,14 @@
       "dx11": 183
     },
     {
-      "name": "RTX 4000 SFF Ada Generation",
-      "dx12": 84,
-      "dx11": 169
-    },
-    {
       "name": "RTX A5500 Laptop GPU",
       "dx12": 84,
       "dx11": 131
+    },
+    {
+      "name": "RTX 4000 SFF Ada Generation",
+      "dx12": 84,
+      "dx11": 169
     },
     {
       "name": "Radeon RX 7700 XT",
@@ -709,14 +709,14 @@
       "dx11": 276
     },
     {
-      "name": "RTX PRO 1000 Blackwell Generation Laptop GPU",
-      "dx12": 72,
-      "dx11": 115
-    },
-    {
       "name": "RTX 2000 Ada Generation",
       "dx12": 72,
       "dx11": 138
+    },
+    {
+      "name": "RTX PRO 1000 Blackwell Generation Laptop GPU",
+      "dx12": 72,
+      "dx11": 115
     },
     {
       "name": "Radeon Pro Vega 64",
@@ -739,14 +739,14 @@
       "dx11": 171
     },
     {
-      "name": "GeForce RTX 3080 Laptop GPU",
-      "dx12": 71,
-      "dx11": 145
-    },
-    {
       "name": "Intel Arc B570",
       "dx12": 71,
       "dx11": 110
+    },
+    {
+      "name": "GeForce RTX 3080 Laptop GPU",
+      "dx12": 71,
+      "dx11": 145
     },
     {
       "name": "GeForce RTX 3070 Ti Laptop GPU",
@@ -1658,14 +1658,14 @@
       "dx11": 60
     },
     {
-      "name": "Radeon R9 Fury",
-      "dx12": 43,
-      "dx11": 57
-    },
-    {
       "name": "Quadro P5200",
       "dx12": 43,
       "dx11": 80
+    },
+    {
+      "name": "Radeon R9 Fury",
+      "dx12": 43,
+      "dx11": 57
     },
     {
       "name": "Radeon Pro Vega II Duo",
@@ -2258,17 +2258,17 @@
       "dx11": 67
     },
     {
-      "name": "RadeonT 780M",
-      "dx12": 30,
-      "dx11": 68
-    },
-    {
       "name": "Radeon R9 280X",
       "dx12": 30
     },
     {
       "name": "Radeon PRO V710 MxGPU",
       "dx12": 30
+    },
+    {
+      "name": "RadeonT 780M",
+      "dx12": 30,
+      "dx11": 68
     },
     {
       "name": "GeForce GTX 780",
@@ -2344,23 +2344,23 @@
       "dx12": 29
     },
     {
+      "name": "T550 Laptop GPU",
+      "dx12": 29
+    },
+    {
       "name": "Quadro T1000",
       "dx12": 29,
       "dx11": 47
     },
     {
-      "name": "T550 Laptop GPU",
-      "dx12": 29
+      "name": "Quadro M5000M",
+      "dx12": 29,
+      "dx11": 54
     },
     {
       "name": "Radeon 780M",
       "dx12": 29,
       "dx11": 65
-    },
-    {
-      "name": "Quadro M5000M",
-      "dx12": 29,
-      "dx11": 54
     },
     {
       "name": "P106-100",
