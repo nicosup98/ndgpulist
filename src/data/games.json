@@ -39,7 +39,7 @@
       "bestReportedTier": "platinum",
       "score": 0.77,
       "confidence": "strong",
-      "totalReports": 2819
+      "totalReports": 2824
     },
     "opengpubenchmarks": {
       "gameId": "cyberpunk_2077_benchmark",
@@ -91,7 +91,7 @@
       "bestReportedTier": "platinum",
       "score": 0.81,
       "confidence": "strong",
-      "totalReports": 209
+      "totalReports": 210
     }
   },
   {
@@ -131,7 +131,7 @@
       "bestReportedTier": "platinum",
       "score": 0.79,
       "confidence": "strong",
-      "totalReports": 2114
+      "totalReports": 2115
     }
   },
   {
@@ -174,7 +174,7 @@
       "bestReportedTier": "platinum",
       "score": 0.72,
       "confidence": "strong",
-      "totalReports": 2081
+      "totalReports": 2083
     }
   },
   {
@@ -218,7 +218,7 @@
       "bestReportedTier": "platinum",
       "score": 0.79,
       "confidence": "strong",
-      "totalReports": 1481
+      "totalReports": 1483
     }
   },
   {
@@ -270,7 +270,7 @@
     "id": "helldivers-2",
     "steamAppId": 553850,
     "name": "HELLDIVERS™ 2",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/1ce535d4e78dacd9c834b3966eef37a25fc7cffb/header_spanish.jpg?t=1793395133",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/943f967fb2b785f8d7171623b1d7fa60812b5350/header_spanish.jpg?t=1796723888",
     "genres": [
       "Acción"
     ],
@@ -302,7 +302,7 @@
       "bestReportedTier": "platinum",
       "score": 0.81,
       "confidence": "strong",
-      "totalReports": 2195
+      "totalReports": 2197
     }
   },
   {
@@ -344,9 +344,9 @@
       "tier": "gold",
       "trendingTier": "gold",
       "bestReportedTier": "platinum",
-      "score": 0.8,
+      "score": 0.81,
       "confidence": "strong",
-      "totalReports": 363
+      "totalReports": 364
     }
   },
   {
@@ -391,7 +391,7 @@
       "bestReportedTier": "platinum",
       "score": 0.82,
       "confidence": "strong",
-      "totalReports": 818
+      "totalReports": 819
     }
   },
   {
@@ -523,7 +523,7 @@
       "bestReportedTier": "platinum",
       "score": 0.87,
       "confidence": "strong",
-      "totalReports": 1899
+      "totalReports": 1901
     }
   },
   {
@@ -733,7 +733,7 @@
       "bestReportedTier": "platinum",
       "score": 0.75,
       "confidence": "strong",
-      "totalReports": 1255
+      "totalReports": 1256
     }
   },
   {
@@ -828,7 +828,7 @@
     "id": "battlefield-6",
     "steamAppId": 2807960,
     "name": "Battlefield™ 6",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1794834044",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
     "genres": [
       "Acción"
     ],

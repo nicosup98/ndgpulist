@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-07T18:31:49.098Z",
+  "scrapedAt": "2026-12-08T17:42:45.400Z",
   "count": 547,
   "entries": [
     {
@@ -176,7 +176,7 @@
     },
     {
       "name": "GeForce RTX 4070 SUPER",
-      "dx12": 110,
+      "dx12": 111,
       "dx11": 270
     },
     {
@@ -220,14 +220,14 @@
       "dx11": 257
     },
     {
-      "name": "GeForce RTX 5070",
-      "dx12": 106,
-      "dx11": 279
-    },
-    {
       "name": "RTX PRO 4000 Blackwell Generation Laptop GPU",
       "dx12": 106,
       "dx11": 224
+    },
+    {
+      "name": "GeForce RTX 5070",
+      "dx12": 106,
+      "dx11": 279
     },
     {
       "name": "GeForce RTX 4070",
@@ -270,6 +270,11 @@
       "dx11": 78
     },
     {
+      "name": "Intel Arc Pro B65",
+      "dx12": 98,
+      "dx11": 134
+    },
+    {
       "name": "Radeon RX 7900M",
       "dx12": 97,
       "dx11": 258
@@ -310,24 +315,24 @@
       "dx11": 304
     },
     {
+      "name": "RTX PRO 4000 Blackwell",
+      "dx12": 93,
+      "dx11": 261
+    },
+    {
       "name": "RTX 4000 Ada Generation",
       "dx12": 93,
       "dx11": 202
     },
     {
-      "name": "RTX PRO 4000 Blackwell",
-      "dx12": 93,
-      "dx11": 260
+      "name": "Radeon 8065S",
+      "dx12": 92,
+      "dx11": 171
     },
     {
       "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
       "dx12": 92,
       "dx11": 210
-    },
-    {
-      "name": "Radeon 8065S",
-      "dx12": 92,
-      "dx11": 171
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
@@ -495,11 +500,6 @@
       "dx11": 166
     },
     {
-      "name": "Radeon AI PRO R9700",
-      "dx12": 82,
-      "dx11": 282
-    },
-    {
       "name": "Barco MXRV-7100",
       "dx12": 81,
       "dx11": 133
@@ -508,6 +508,11 @@
       "name": "Radeon RX 6750 XT",
       "dx12": 81,
       "dx11": 180
+    },
+    {
+      "name": "Radeon AI PRO R9700",
+      "dx12": 81,
+      "dx11": 283
     },
     {
       "name": "Radeon RX 6750 GRE 12GB",
@@ -863,14 +868,14 @@
       "dx11": 152
     },
     {
-      "name": "GeForce RTX 3060 8GB",
-      "dx12": 66,
-      "dx11": 106
-    },
-    {
       "name": "RTX 2000 Ada Generation Laptop GPU",
       "dx12": 66,
       "dx11": 123
+    },
+    {
+      "name": "GeForce RTX 3060 8GB",
+      "dx12": 66,
+      "dx11": 106
     },
     {
       "name": "TITAN Xp COLLECTORS EDITION",
@@ -1096,14 +1101,14 @@
       "dx11": 86
     },
     {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 249
-    },
-    {
       "name": "Radeon RX 6600S",
       "dx12": 58,
       "dx11": 121
+    },
+    {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 249
     },
     {
       "name": "Quadro RTX 5000",
@@ -1217,7 +1222,7 @@
     },
     {
       "name": "Intel Arc Pro B390 GPU",
-      "dx12": 55,
+      "dx12": 54,
       "dx11": 75
     },
     {
@@ -1277,7 +1282,7 @@
     {
       "name": "GeForce GTX 1070 Ti",
       "dx12": 53,
-      "dx11": 107
+      "dx11": 106
     },
     {
       "name": "Quadro RTX 4000",
@@ -1450,14 +1455,14 @@
       "dx11": 146
     },
     {
-      "name": "GeForce RTX 2070 Super with Max-Q Design",
-      "dx12": 48,
-      "dx11": 110
-    },
-    {
       "name": "RTX 2000 Ada Generation Embedded GPU",
       "dx12": 48,
       "dx11": 118
+    },
+    {
+      "name": "GeForce RTX 2070 Super with Max-Q Design",
+      "dx12": 48,
+      "dx11": 110
     },
     {
       "name": "Tesla V100-PCIE-16GB",
@@ -1863,14 +1868,14 @@
       "dx11": 77
     },
     {
-      "name": "Radeon R9 290",
-      "dx12": 37,
-      "dx11": 50
-    },
-    {
       "name": "Radeon PRO W7800 48GB",
       "dx12": 37,
       "dx11": 120
+    },
+    {
+      "name": "Radeon R9 290",
+      "dx12": 37,
+      "dx11": 50
     },
     {
       "name": "Tesla T4",
@@ -1972,11 +1977,11 @@
       "dx11": 92
     },
     {
-      "name": "Intel Arc A380",
+      "name": "NVIDIA A40-4Q",
       "dx12": 35
     },
     {
-      "name": "NVIDIA A40-4Q",
+      "name": "Intel Arc A380",
       "dx12": 35
     },
     {
@@ -2141,14 +2146,14 @@
       "dx11": 60
     },
     {
-      "name": "Radeon 880M",
-      "dx12": 32,
-      "dx11": 72
-    },
-    {
       "name": "Quadro T2000 with Max-Q Design",
       "dx12": 32,
       "dx11": 53
+    },
+    {
+      "name": "Radeon 880M",
+      "dx12": 32,
+      "dx11": 72
     },
     {
       "name": "NVIDIA T600 Laptop GPU",
@@ -2344,10 +2349,6 @@
       "dx12": 29
     },
     {
-      "name": "T550 Laptop GPU",
-      "dx12": 29
-    },
-    {
       "name": "Quadro T1000",
       "dx12": 29,
       "dx11": 47
@@ -2361,6 +2362,10 @@
       "name": "Radeon 780M",
       "dx12": 29,
       "dx11": 65
+    },
+    {
+      "name": "T550 Laptop GPU",
+      "dx12": 29
     },
     {
       "name": "P106-100",
@@ -2410,8 +2415,7 @@
     },
     {
       "name": "Quadro P2000",
-      "dx12": 29,
-      "dx11": 46
+      "dx12": 29
     },
     {
       "name": "GRID RTX8000P-4Q",
@@ -2457,10 +2461,6 @@
       "name": "RadeonT 760M",
       "dx12": 28,
       "dx11": 54
-    },
-    {
-      "name": "VMware Horizon Indirect Display Driver",
-      "dx12": 28
     },
     {
       "name": "Mirage Driver",
