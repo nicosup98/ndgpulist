@@ -6,7 +6,7 @@
     "https://raw.githubusercontent.com/voidful/gpu-info-api/gpu-data/gpu.json"
   ],
   "unit": "Rendimiento Relativo (%) (RTX 4090 = 100%) y Shaders/TMUs/ROPs",
-  "scrapedAt": "2026-12-08T17:42:56.406Z",
+  "scrapedAt": "2026-12-09T20:00:18.573Z",
   "count": 108,
   "entries": [
     {
@@ -126,7 +126,7 @@
       "tmus": 224,
       "rops": 80,
       "shadersTmusRops": "7168 / 224 / 80",
-      "relativePerformancePct": 68.9,
+      "relativePerformancePct": 69.3,
       "launchDate": "2024-01-17 00:00:00"
     },
     {

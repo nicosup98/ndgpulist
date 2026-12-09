@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-08T17:42:45.400Z",
+  "scrapedAt": "2026-12-09T20:00:07.127Z",
   "count": 547,
   "entries": [
     {
@@ -90,14 +90,14 @@
       "dx11": 186
     },
     {
-      "name": "RTX PRO 4500 Blackwell",
-      "dx12": 123,
-      "dx11": 314
-    },
-    {
       "name": "GeForce RTX 5090 D v2",
       "dx12": 122,
       "dx11": 340
+    },
+    {
+      "name": "RTX PRO 4500 Blackwell",
+      "dx12": 122,
+      "dx11": 314
     },
     {
       "name": "GeForce RTX 3090 Ti",
@@ -310,14 +310,14 @@
       "dx11": 183
     },
     {
-      "name": "Radeon PRO W7800",
-      "dx12": 93,
-      "dx11": 304
-    },
-    {
       "name": "RTX PRO 4000 Blackwell",
       "dx12": 93,
       "dx11": 261
+    },
+    {
+      "name": "Radeon PRO W7800",
+      "dx12": 93,
+      "dx11": 304
     },
     {
       "name": "RTX 4000 Ada Generation",
@@ -332,7 +332,7 @@
     {
       "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
       "dx12": 92,
-      "dx11": 210
+      "dx11": 211
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
@@ -385,14 +385,14 @@
       "dx11": 199
     },
     {
-      "name": "RTX A6000",
-      "dx12": 89,
-      "dx11": 190
-    },
-    {
       "name": "Radeon RX 7800M",
       "dx12": 89,
       "dx11": 176
+    },
+    {
+      "name": "RTX A6000",
+      "dx12": 89,
+      "dx11": 190
     },
     {
       "name": "Radeon Pro W6900X",
@@ -510,14 +510,14 @@
       "dx11": 180
     },
     {
-      "name": "Radeon AI PRO R9700",
-      "dx12": 81,
-      "dx11": 283
-    },
-    {
       "name": "Radeon RX 6750 GRE 12GB",
       "dx12": 81,
       "dx11": 171
+    },
+    {
+      "name": "Radeon AI PRO R9700",
+      "dx12": 81,
+      "dx11": 284
     },
     {
       "name": "Radeon RX 6850M XT",
@@ -620,7 +620,7 @@
     },
     {
       "name": "Intel Arc Pro B60",
-      "dx12": 76,
+      "dx12": 77,
       "dx11": 120
     },
     {
@@ -953,11 +953,6 @@
       "dx11": 237
     },
     {
-      "name": "Radeon Pro VII",
-      "dx12": 64,
-      "dx11": 82
-    },
-    {
       "name": "Tesla V100-SXM2-16GB",
       "dx12": 64,
       "dx11": 98
@@ -976,6 +971,11 @@
       "name": "nVidia L40",
       "dx12": 63,
       "dx11": 291
+    },
+    {
+      "name": "Radeon Pro VII",
+      "dx12": 63,
+      "dx11": 82
     },
     {
       "name": "RTX A3000 12GB Laptop GPU",
@@ -1086,6 +1086,11 @@
       "dx11": 83
     },
     {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 249
+    },
+    {
       "name": "OrayIddDriver Device",
       "dx12": 58,
       "dx11": 139
@@ -1104,11 +1109,6 @@
       "name": "Radeon RX 6600S",
       "dx12": 58,
       "dx11": 121
-    },
-    {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 249
     },
     {
       "name": "Quadro RTX 5000",
@@ -1282,7 +1282,7 @@
     {
       "name": "GeForce GTX 1070 Ti",
       "dx12": 53,
-      "dx11": 106
+      "dx11": 107
     },
     {
       "name": "Quadro RTX 4000",
@@ -1365,19 +1365,24 @@
       "dx11": 153
     },
     {
+      "name": "L4",
+      "dx12": 51,
+      "dx11": 89
+    },
+    {
       "name": "GeForce GTX 1660 Ti",
       "dx12": 51,
       "dx11": 102
     },
     {
-      "name": "Quadro RTX 5000 with Max-Q Design",
-      "dx12": 51,
-      "dx11": 110
-    },
-    {
       "name": "Quadro GP100",
       "dx12": 51,
       "dx11": 136
+    },
+    {
+      "name": "Quadro RTX 5000 with Max-Q Design",
+      "dx12": 51,
+      "dx11": 110
     },
     {
       "name": "Radeon RX 6600M",
@@ -1413,11 +1418,6 @@
       "name": "GeForce GTX TITAN X",
       "dx12": 50,
       "dx11": 103
-    },
-    {
-      "name": "L4",
-      "dx12": 50,
-      "dx11": 83
     },
     {
       "name": "Radeon PRO W6600",
@@ -1648,14 +1648,14 @@
       "dx11": 78
     },
     {
+      "name": "Radeon RX 6550M",
+      "dx12": 43,
+      "dx11": 78
+    },
+    {
       "name": "Quadro RTX 3000",
       "dx12": 43,
       "dx11": 83
-    },
-    {
-      "name": "Radeon RX 6550M",
-      "dx12": 43,
-      "dx11": 77
     },
     {
       "name": "Radeon RX 580",
@@ -1698,11 +1698,6 @@
       "dx11": 64
     },
     {
-      "name": "Radeon RX 9050 4GB",
-      "dx12": 42,
-      "dx11": 100
-    },
-    {
       "name": "Radeon Pro WX 7130",
       "dx12": 42
     },
@@ -1720,6 +1715,11 @@
       "name": "Radeon RX 7600M",
       "dx12": 41,
       "dx11": 107
+    },
+    {
+      "name": "Radeon RX 9050 4GB",
+      "dx12": 41,
+      "dx11": 100
     },
     {
       "name": "Radeon RX 480",
@@ -2085,7 +2085,7 @@
     },
     {
       "name": "GeForce GTX 1650 Ti",
-      "dx12": 33,
+      "dx12": 34,
       "dx11": 61
     },
     {
@@ -2198,6 +2198,11 @@
       "dx12": 32
     },
     {
+      "name": "Radeon RX 9050",
+      "dx12": 31,
+      "dx11": 111
+    },
+    {
       "name": "L4-12Q",
       "dx12": 31
     },
@@ -2214,11 +2219,6 @@
     {
       "name": "L40S-16Q",
       "dx12": 31
-    },
-    {
-      "name": "Radeon RX 9050",
-      "dx12": 31,
-      "dx11": 111
     },
     {
       "name": "GeForce GTX 980M",
@@ -2354,14 +2354,14 @@
       "dx11": 47
     },
     {
-      "name": "Quadro M5000M",
-      "dx12": 29,
-      "dx11": 54
-    },
-    {
       "name": "Radeon 780M",
       "dx12": 29,
       "dx11": 65
+    },
+    {
+      "name": "Quadro M5000M",
+      "dx12": 29,
+      "dx11": 54
     },
     {
       "name": "T550 Laptop GPU",
