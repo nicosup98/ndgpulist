@@ -3,7 +3,7 @@
     "id": "cyberpunk-2077",
     "steamAppId": 1091500,
     "name": "Cyberpunk 2077",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "genres": [
       "Rol"
     ],
@@ -740,7 +740,7 @@
     "id": "dota-2",
     "steamAppId": 570,
     "name": "Dota 2",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796325005",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
     "genres": [
       "Acción",
       "Estrategia",

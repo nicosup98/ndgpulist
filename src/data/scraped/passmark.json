@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-09T20:00:07.127Z",
+  "scrapedAt": "2026-12-10T21:59:07.366Z",
   "count": 547,
   "entries": [
     {
@@ -25,14 +25,14 @@
       "dx11": 340
     },
     {
+      "name": "RTX PRO 6000 Blackwell Workstation Edition",
+      "dx12": 152,
+      "dx11": 335
+    },
+    {
       "name": "nVidia L40-48Q",
       "dx12": 152,
       "dx11": 233
-    },
-    {
-      "name": "RTX PRO 6000 Blackwell Workstation Edition",
-      "dx12": 152,
-      "dx11": 336
     },
     {
       "name": "nVidia L40-4Q",
@@ -95,14 +95,14 @@
       "dx11": 340
     },
     {
-      "name": "RTX PRO 4500 Blackwell",
-      "dx12": 122,
-      "dx11": 314
-    },
-    {
       "name": "GeForce RTX 3090 Ti",
       "dx12": 121,
       "dx11": 237
+    },
+    {
+      "name": "RTX PRO 4500 Blackwell",
+      "dx12": 120,
+      "dx11": 311
     },
     {
       "name": "GeForce RTX 4070 Ti SUPER",
@@ -325,14 +325,14 @@
       "dx11": 202
     },
     {
-      "name": "Radeon 8065S",
-      "dx12": 92,
-      "dx11": 171
-    },
-    {
       "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
       "dx12": 92,
       "dx11": 211
+    },
+    {
+      "name": "Radeon 8065S",
+      "dx12": 92,
+      "dx11": 171
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
@@ -366,7 +366,7 @@
     },
     {
       "name": "Radeon RX 6800",
-      "dx12": 89,
+      "dx12": 90,
       "dx11": 211
     },
     {
@@ -420,14 +420,14 @@
       "dx11": 95
     },
     {
-      "name": "GeForce RTX 4060 Ti",
-      "dx12": 86,
-      "dx11": 202
-    },
-    {
       "name": "Radeon Pro V620 MxGPU",
       "dx12": 86,
       "dx11": 100
+    },
+    {
+      "name": "GeForce RTX 4060 Ti",
+      "dx12": 86,
+      "dx11": 202
     },
     {
       "name": "GeForce RTX 4070 Laptop GPU",
@@ -554,14 +554,14 @@
       "dx11": 209
     },
     {
-      "name": "GeForce RTX 5060 Ti 8GB",
-      "dx12": 79,
-      "dx11": 220
-    },
-    {
       "name": "spacedesk Adapter",
       "dx12": 79,
       "dx11": 176
+    },
+    {
+      "name": "GeForce RTX 5060 Ti 8GB",
+      "dx12": 79,
+      "dx11": 220
     },
     {
       "name": "GeForce RTX 5060 Laptop GPU",
@@ -863,9 +863,9 @@
       "dx12": 66
     },
     {
-      "name": "GeForce GTX 1080 Ti",
+      "name": "GeForce RTX 3060 8GB",
       "dx12": 66,
-      "dx11": 152
+      "dx11": 107
     },
     {
       "name": "RTX 2000 Ada Generation Laptop GPU",
@@ -873,9 +873,9 @@
       "dx11": 123
     },
     {
-      "name": "GeForce RTX 3060 8GB",
+      "name": "GeForce GTX 1080 Ti",
       "dx12": 66,
-      "dx11": 106
+      "dx11": 152
     },
     {
       "name": "TITAN Xp COLLECTORS EDITION",
@@ -933,14 +933,14 @@
       "dx11": 151
     },
     {
-      "name": "Intel Arc A580",
-      "dx12": 65,
-      "dx11": 72
-    },
-    {
       "name": "Radeon RX 7600M XT",
       "dx12": 65,
       "dx11": 138
+    },
+    {
+      "name": "Intel Arc A580",
+      "dx12": 65,
+      "dx11": 72
     },
     {
       "name": "GeForce RTX 5050",
@@ -1086,11 +1086,6 @@
       "dx11": 83
     },
     {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 249
-    },
-    {
       "name": "OrayIddDriver Device",
       "dx12": 58,
       "dx11": 139
@@ -1134,6 +1129,11 @@
       "name": "Intel Arc Pro A60",
       "dx12": 57,
       "dx11": 56
+    },
+    {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 57,
+      "dx11": 246
     },
     {
       "name": "EIZO Quadro MED-XN92",
@@ -1282,17 +1282,17 @@
     {
       "name": "GeForce GTX 1070 Ti",
       "dx12": 53,
-      "dx11": 107
-    },
-    {
-      "name": "Quadro RTX 4000",
-      "dx12": 52,
-      "dx11": 127
+      "dx11": 106
     },
     {
       "name": "RTX A1000 6GB Laptop GPU",
       "dx12": 52,
       "dx11": 63
+    },
+    {
+      "name": "Quadro RTX 4000",
+      "dx12": 52,
+      "dx11": 127
     },
     {
       "name": "Quadro P6000",
@@ -1303,6 +1303,11 @@
       "name": "RTX A2000 8GB Laptop GPU",
       "dx12": 52,
       "dx11": 70
+    },
+    {
+      "name": "L4",
+      "dx12": 52,
+      "dx11": 93
     },
     {
       "name": "Tesla P100-PCIE-12GB",
@@ -1363,11 +1368,6 @@
       "name": "Radeon RX 6600",
       "dx12": 51,
       "dx11": 153
-    },
-    {
-      "name": "L4",
-      "dx12": 51,
-      "dx11": 89
     },
     {
       "name": "GeForce GTX 1660 Ti",
@@ -2354,14 +2354,14 @@
       "dx11": 47
     },
     {
-      "name": "Radeon 780M",
-      "dx12": 29,
-      "dx11": 65
-    },
-    {
       "name": "Quadro M5000M",
       "dx12": 29,
       "dx11": 54
+    },
+    {
+      "name": "Radeon 780M",
+      "dx12": 29,
+      "dx11": 65
     },
     {
       "name": "T550 Laptop GPU",
