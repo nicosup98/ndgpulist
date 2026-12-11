@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-10T21:59:07.366Z",
+  "scrapedAt": "2026-12-11T22:54:41.300Z",
   "count": 547,
   "entries": [
     {
@@ -325,14 +325,14 @@
       "dx11": 202
     },
     {
-      "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
-      "dx12": 92,
-      "dx11": 211
-    },
-    {
       "name": "Radeon 8065S",
       "dx12": 92,
       "dx11": 171
+    },
+    {
+      "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
+      "dx12": 92,
+      "dx11": 211
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
@@ -719,14 +719,14 @@
       "dx11": 138
     },
     {
-      "name": "RTX PRO 1000 Blackwell Generation Laptop GPU",
-      "dx12": 72,
-      "dx11": 115
-    },
-    {
       "name": "Radeon Pro Vega 64",
       "dx12": 71,
       "dx11": 72
+    },
+    {
+      "name": "RTX PRO 1000 Blackwell Generation Laptop GPU",
+      "dx12": 71,
+      "dx11": 115
     },
     {
       "name": "GeForce RTX 2080",
@@ -928,14 +928,14 @@
       "dx11": 130
     },
     {
-      "name": "Radeon PRO W6600X",
-      "dx12": 65,
-      "dx11": 151
-    },
-    {
       "name": "Radeon RX 7600M XT",
       "dx12": 65,
       "dx11": 138
+    },
+    {
+      "name": "Radeon PRO W6600X",
+      "dx12": 65,
+      "dx11": 151
     },
     {
       "name": "Intel Arc A580",
@@ -1111,6 +1111,11 @@
       "dx11": 141
     },
     {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 246
+    },
+    {
       "name": "GeForce RTX 3060 Laptop GPU",
       "dx12": 58,
       "dx11": 109
@@ -1129,11 +1134,6 @@
       "name": "Intel Arc Pro A60",
       "dx12": 57,
       "dx11": 56
-    },
-    {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 57,
-      "dx11": 246
     },
     {
       "name": "EIZO Quadro MED-XN92",
@@ -1282,17 +1282,17 @@
     {
       "name": "GeForce GTX 1070 Ti",
       "dx12": 53,
-      "dx11": 106
-    },
-    {
-      "name": "RTX A1000 6GB Laptop GPU",
-      "dx12": 52,
-      "dx11": 63
+      "dx11": 107
     },
     {
       "name": "Quadro RTX 4000",
       "dx12": 52,
       "dx11": 127
+    },
+    {
+      "name": "RTX A1000 6GB Laptop GPU",
+      "dx12": 52,
+      "dx11": 63
     },
     {
       "name": "Quadro P6000",
