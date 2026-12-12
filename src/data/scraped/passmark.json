@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-11T22:54:41.300Z",
+  "scrapedAt": "2026-12-12T21:37:09.891Z",
   "count": 547,
   "entries": [
     {
@@ -385,14 +385,14 @@
       "dx11": 199
     },
     {
-      "name": "Radeon RX 7800M",
-      "dx12": 89,
-      "dx11": 176
-    },
-    {
       "name": "RTX A6000",
       "dx12": 89,
       "dx11": 190
+    },
+    {
+      "name": "Radeon RX 7800M",
+      "dx12": 88,
+      "dx11": 174
     },
     {
       "name": "Radeon Pro W6900X",
@@ -903,6 +903,11 @@
       "dx11": 102
     },
     {
+      "name": "Radeon PRO W7600",
+      "dx12": 65,
+      "dx11": 155
+    },
+    {
       "name": "Radeon Pro Vega 56",
       "dx12": 65,
       "dx11": 64
@@ -918,11 +923,6 @@
       "dx11": 86
     },
     {
-      "name": "Radeon PRO W7600",
-      "dx12": 65,
-      "dx11": 155
-    },
-    {
       "name": "Radeon RX 6700M",
       "dx12": 65,
       "dx11": 130
@@ -933,14 +933,14 @@
       "dx11": 138
     },
     {
-      "name": "Radeon PRO W6600X",
-      "dx12": 65,
-      "dx11": 151
-    },
-    {
       "name": "Intel Arc A580",
       "dx12": 65,
       "dx11": 72
+    },
+    {
+      "name": "Radeon PRO W6600X",
+      "dx12": 65,
+      "dx11": 151
     },
     {
       "name": "GeForce RTX 5050",
@@ -1106,14 +1106,14 @@
       "dx11": 121
     },
     {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 245
+    },
+    {
       "name": "Quadro RTX 5000",
       "dx12": 58,
       "dx11": 141
-    },
-    {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 246
     },
     {
       "name": "GeForce RTX 3060 Laptop GPU",
@@ -1166,14 +1166,14 @@
       "dx11": 164
     },
     {
-      "name": "Radeon RX 7600",
-      "dx12": 56,
-      "dx11": 172
-    },
-    {
       "name": "RTX A3000 Laptop GPU",
       "dx12": 56,
       "dx11": 102
+    },
+    {
+      "name": "Radeon RX 7600",
+      "dx12": 56,
+      "dx11": 172
     },
     {
       "name": "Radeon RX 9060 XT 8GB",
@@ -1485,14 +1485,14 @@
       "dx11": 93
     },
     {
-      "name": "A40-48Q",
-      "dx12": 47,
-      "dx11": 88
-    },
-    {
       "name": "GeForce RTX 2080 with Max-Q Design",
       "dx12": 47,
       "dx11": 113
+    },
+    {
+      "name": "A40-48Q",
+      "dx12": 47,
+      "dx11": 88
     },
     {
       "name": "RTX A2000 Laptop GPU",
@@ -1977,11 +1977,11 @@
       "dx11": 92
     },
     {
-      "name": "NVIDIA A40-4Q",
+      "name": "Intel Arc A380",
       "dx12": 35
     },
     {
-      "name": "Intel Arc A380",
+      "name": "NVIDIA A40-4Q",
       "dx12": 35
     },
     {
@@ -2156,13 +2156,13 @@
       "dx11": 72
     },
     {
+      "name": "Radeon R9 380",
+      "dx12": 32
+    },
+    {
       "name": "NVIDIA T600 Laptop GPU",
       "dx12": 32,
       "dx11": 51
-    },
-    {
-      "name": "Radeon R9 380",
-      "dx12": 32
     },
     {
       "name": "FirePro W9000",
