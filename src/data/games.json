@@ -39,7 +39,7 @@
       "bestReportedTier": "platinum",
       "score": 0.77,
       "confidence": "strong",
-      "totalReports": 2824
+      "totalReports": 2830
     },
     "opengpubenchmarks": {
       "gameId": "cyberpunk_2077_benchmark",
@@ -174,7 +174,7 @@
       "bestReportedTier": "platinum",
       "score": 0.72,
       "confidence": "strong",
-      "totalReports": 2083
+      "totalReports": 2086
     }
   },
   {
@@ -263,7 +263,7 @@
       "bestReportedTier": "platinum",
       "score": 0.84,
       "confidence": "strong",
-      "totalReports": 1536
+      "totalReports": 1538
     }
   },
   {
@@ -391,7 +391,7 @@
       "bestReportedTier": "platinum",
       "score": 0.82,
       "confidence": "strong",
-      "totalReports": 819
+      "totalReports": 821
     }
   },
   {
@@ -523,7 +523,7 @@
       "bestReportedTier": "platinum",
       "score": 0.87,
       "confidence": "strong",
-      "totalReports": 1901
+      "totalReports": 1906
     }
   },
   {
@@ -733,7 +733,7 @@
       "bestReportedTier": "platinum",
       "score": 0.75,
       "confidence": "strong",
-      "totalReports": 1256
+      "totalReports": 1258
     }
   },
   {
@@ -953,7 +953,7 @@
       "bestReportedTier": "platinum",
       "score": 0.82,
       "confidence": "strong",
-      "totalReports": 1664
+      "totalReports": 1670
     }
   }
 ]
