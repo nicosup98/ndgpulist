@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-13T20:56:53.744Z",
+  "scrapedAt": "2026-12-15T00:37:49.402Z",
   "count": 547,
   "entries": [
     {
@@ -91,7 +91,7 @@
     },
     {
       "name": "GeForce RTX 5090 D v2",
-      "dx12": 122,
+      "dx12": 121,
       "dx11": 340
     },
     {
@@ -180,14 +180,14 @@
       "dx11": 270
     },
     {
-      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
-      "dx12": 110,
-      "dx11": 288
-    },
-    {
       "name": "RTX PRO 5000 Blackwell Generation Laptop GPU",
       "dx12": 110,
       "dx11": 248
+    },
+    {
+      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "dx12": 109,
+      "dx11": 286
     },
     {
       "name": "Insignia USB3.0 to dual HDMI Adapter",
@@ -337,7 +337,7 @@
     {
       "name": "GeForce RTX 5070 Laptop GPU",
       "dx12": 91,
-      "dx11": 184
+      "dx11": 185
     },
     {
       "name": "Radeon AI PRO R9700S",
@@ -517,7 +517,7 @@
     {
       "name": "Radeon AI PRO R9700",
       "dx12": 81,
-      "dx11": 284
+      "dx11": 283
     },
     {
       "name": "Radeon RX 6850M XT",
@@ -604,6 +604,11 @@
       "dx11": 279
     },
     {
+      "name": "Intel Arc Pro B60",
+      "dx12": 77,
+      "dx11": 120
+    },
+    {
       "name": "Radeon VII",
       "dx12": 77,
       "dx11": 103
@@ -617,11 +622,6 @@
       "name": "GeForce RTX 5060",
       "dx12": 77,
       "dx11": 199
-    },
-    {
-      "name": "Intel Arc Pro B60",
-      "dx12": 77,
-      "dx11": 120
     },
     {
       "name": "Radeon PRO W7700",
@@ -654,14 +654,14 @@
       "dx11": 103
     },
     {
-      "name": "RTX A4500 Laptop GPU",
-      "dx12": 75,
-      "dx11": 132
-    },
-    {
       "name": "GeForce RTX 2080 SUPER",
       "dx12": 75,
       "dx11": 168
+    },
+    {
+      "name": "RTX A4500 Laptop GPU",
+      "dx12": 75,
+      "dx11": 132
     },
     {
       "name": "TITAN V",
@@ -746,7 +746,7 @@
     {
       "name": "Intel Arc B570",
       "dx12": 71,
-      "dx11": 110
+      "dx11": 111
     },
     {
       "name": "GeForce RTX 3080 Laptop GPU",
@@ -868,14 +868,14 @@
       "dx11": 107
     },
     {
-      "name": "RTX 2000 Ada Generation Laptop GPU",
-      "dx12": 66,
-      "dx11": 123
-    },
-    {
       "name": "GeForce GTX 1080 Ti",
       "dx12": 66,
       "dx11": 152
+    },
+    {
+      "name": "RTX 2000 Ada Generation Laptop GPU",
+      "dx12": 66,
+      "dx11": 123
     },
     {
       "name": "TITAN Xp COLLECTORS EDITION",
@@ -928,6 +928,11 @@
       "dx11": 130
     },
     {
+      "name": "Radeon PRO W6600X",
+      "dx12": 65,
+      "dx11": 151
+    },
+    {
       "name": "Radeon RX 7600M XT",
       "dx12": 65,
       "dx11": 138
@@ -936,11 +941,6 @@
       "name": "Intel Arc A580",
       "dx12": 65,
       "dx11": 72
-    },
-    {
-      "name": "Radeon PRO W6600X",
-      "dx12": 65,
-      "dx11": 151
     },
     {
       "name": "GeForce RTX 5050",
@@ -1106,14 +1106,14 @@
       "dx11": 141
     },
     {
-      "name": "Radeon RX 6600S",
-      "dx12": 58,
-      "dx11": 121
-    },
-    {
       "name": "Radeon RX 9070 GRE",
       "dx12": 58,
       "dx11": 245
+    },
+    {
+      "name": "Radeon RX 6600S",
+      "dx12": 58,
+      "dx11": 121
     },
     {
       "name": "GeForce RTX 3060 Laptop GPU",
@@ -1390,14 +1390,14 @@
       "dx11": 137
     },
     {
-      "name": "RTX6000-Ada-3A",
-      "dx12": 51,
-      "dx11": 220
-    },
-    {
       "name": "GeForce GTX 1660 SUPER",
       "dx12": 51,
       "dx11": 104
+    },
+    {
+      "name": "RTX6000-Ada-3A",
+      "dx12": 51,
+      "dx11": 220
     },
     {
       "name": "Radeon Pro SSG",
@@ -1683,14 +1683,14 @@
       "dx11": 47
     },
     {
-      "name": "GeForce GTX 1080 with Max-Q Design",
-      "dx12": 42,
-      "dx11": 102
-    },
-    {
       "name": "Quadro M6000 24GB",
       "dx12": 42,
       "dx11": 91
+    },
+    {
+      "name": "GeForce GTX 1080 with Max-Q Design",
+      "dx12": 42,
+      "dx11": 102
     },
     {
       "name": "L40S-12Q",
@@ -2364,13 +2364,13 @@
       "dx11": 65
     },
     {
-      "name": "T550 Laptop GPU",
-      "dx12": 29
-    },
-    {
       "name": "P106-100",
       "dx12": 29,
       "dx11": 65
+    },
+    {
+      "name": "T550 Laptop GPU",
+      "dx12": 29
     },
     {
       "name": "CMP 30HX",
@@ -2523,11 +2523,11 @@
       "dx11": 52
     },
     {
-      "name": "Radeon Ryzen 9 PRO 6950H",
+      "name": "Radeon 760M",
       "dx11": 52
     },
     {
-      "name": "Radeon 760M",
+      "name": "Radeon Ryzen 9 PRO 6950H",
       "dx11": 52
     },
     {
