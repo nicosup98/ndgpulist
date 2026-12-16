@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-16T01:55:39.687Z",
+  "scrapedAt": "2026-12-16T16:43:35.433Z",
   "count": 547,
   "entries": [
     {
@@ -325,14 +325,14 @@
       "dx11": 202
     },
     {
-      "name": "Radeon 8065S",
-      "dx12": 92,
-      "dx11": 171
-    },
-    {
       "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
       "dx12": 92,
       "dx11": 211
+    },
+    {
+      "name": "Radeon 8065S",
+      "dx12": 92,
+      "dx11": 171
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
@@ -366,7 +366,7 @@
     },
     {
       "name": "Radeon RX 6800",
-      "dx12": 90,
+      "dx12": 89,
       "dx11": 211
     },
     {
@@ -455,14 +455,14 @@
       "dx11": 131
     },
     {
-      "name": "RTX 4000 SFF Ada Generation",
-      "dx12": 84,
-      "dx11": 169
-    },
-    {
       "name": "Radeon RX 7700 XT",
       "dx12": 84,
       "dx11": 232
+    },
+    {
+      "name": "RTX 4000 SFF Ada Generation",
+      "dx12": 83,
+      "dx11": 169
     },
     {
       "name": "TITAN RTX",
@@ -868,24 +868,24 @@
       "dx11": 107
     },
     {
-      "name": "RTX 2000 Ada Generation Laptop GPU",
-      "dx12": 66,
-      "dx11": 123
-    },
-    {
       "name": "GeForce GTX 1080 Ti",
       "dx12": 66,
       "dx11": 152
     },
     {
-      "name": "TITAN Xp COLLECTORS EDITION",
+      "name": "RTX 2000 Ada Generation Laptop GPU",
       "dx12": 66,
-      "dx11": 156
+      "dx11": 123
     },
     {
       "name": "Radeon PRO W7600",
       "dx12": 66,
-      "dx11": 155
+      "dx11": 156
+    },
+    {
+      "name": "TITAN Xp COLLECTORS EDITION",
+      "dx12": 66,
+      "dx11": 156
     },
     {
       "name": "Radeon RX 6800M",
@@ -915,7 +915,7 @@
     {
       "name": "GeForce RTX 5050 Laptop GPU",
       "dx12": 65,
-      "dx11": 125
+      "dx11": 126
     },
     {
       "name": "Radeon RX Vega 64",
@@ -928,14 +928,14 @@
       "dx11": 130
     },
     {
-      "name": "Radeon PRO W6600X",
-      "dx12": 65,
-      "dx11": 151
-    },
-    {
       "name": "Radeon RX 7600M XT",
       "dx12": 65,
       "dx11": 138
+    },
+    {
+      "name": "Radeon PRO W6600X",
+      "dx12": 65,
+      "dx11": 151
     },
     {
       "name": "Intel Arc A580",
@@ -1126,11 +1126,6 @@
       "dx11": 133
     },
     {
-      "name": "Radeon RX 9060 XT LP",
-      "dx12": 58,
-      "dx11": 192
-    },
-    {
       "name": "Intel Arc Pro A60",
       "dx12": 57,
       "dx11": 56
@@ -1154,6 +1149,11 @@
       "name": "Radeon Vega Frontier Edition",
       "dx12": 57,
       "dx11": 79
+    },
+    {
+      "name": "Radeon RX 9060 XT LP",
+      "dx12": 56,
+      "dx11": 192
     },
     {
       "name": "Radeon RX Vega 56",
@@ -1535,6 +1535,11 @@
       "dx11": 83
     },
     {
+      "name": "Radeon PRO W7500",
+      "dx12": 46,
+      "dx11": 125
+    },
+    {
       "name": "GeForce RTX 3050 4GB Laptop GPU",
       "dx12": 46,
       "dx11": 71
@@ -1543,11 +1548,6 @@
       "name": "GeForce RTX 3050 A Laptop GPU",
       "dx12": 46,
       "dx11": 89
-    },
-    {
-      "name": "Radeon PRO W7500",
-      "dx12": 46,
-      "dx11": 125
     },
     {
       "name": "Radeon Pro Duo",
@@ -1908,6 +1908,11 @@
       "dx11": 73
     },
     {
+      "name": "Quadro P3200 with Max-Q Design",
+      "dx12": 37,
+      "dx11": 62
+    },
+    {
       "name": "A40",
       "dx12": 37,
       "dx11": 79
@@ -1916,11 +1921,6 @@
       "name": "L40S-6Q",
       "dx12": 37,
       "dx11": 72
-    },
-    {
-      "name": "Quadro P3200 with Max-Q Design",
-      "dx12": 37,
-      "dx11": 62
     },
     {
       "name": "Tesla P4",
@@ -1972,13 +1972,13 @@
       "dx11": 70
     },
     {
+      "name": "Intel Arc A380",
+      "dx12": 35
+    },
+    {
       "name": "EIZO Quadro MED-XN91",
       "dx12": 35,
       "dx11": 92
-    },
-    {
-      "name": "Intel Arc A380",
-      "dx12": 35
     },
     {
       "name": "NVIDIA A40-4Q",
@@ -2156,13 +2156,13 @@
       "dx11": 72
     },
     {
-      "name": "Radeon R9 380",
-      "dx12": 32
-    },
-    {
       "name": "NVIDIA T600 Laptop GPU",
       "dx12": 32,
       "dx11": 51
+    },
+    {
+      "name": "Radeon R9 380",
+      "dx12": 32
     },
     {
       "name": "FirePro W9000",
@@ -2306,14 +2306,14 @@
       "dx11": 52
     },
     {
-      "name": "Ryzen 9 PRO 6950H with Radeon Graphics",
-      "dx12": 30,
-      "dx11": 59
-    },
-    {
       "name": "Qualcomm Adreno X2-90 GPU",
       "dx12": 30,
       "dx11": 62
+    },
+    {
+      "name": "Ryzen 9 PRO 6950H with Radeon Graphics",
+      "dx12": 30,
+      "dx11": 59
     },
     {
       "name": "Radeon RX 5500M",
@@ -2611,10 +2611,6 @@
       "dx11": 48
     },
     {
-      "name": "Radeon Ryzen Z2 Go",
-      "dx11": 48
-    },
-    {
       "name": "Radeon Pro 5300",
       "dx11": 48
     },
@@ -2628,6 +2624,10 @@
     },
     {
       "name": "Ryzen 7 Pro 7735U with Radeon Graphics",
+      "dx11": 48
+    },
+    {
+      "name": "Radeon Ryzen Z2 Go",
       "dx11": 48
     },
     {
