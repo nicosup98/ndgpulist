@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-15T00:37:49.402Z",
+  "scrapedAt": "2026-12-16T01:55:39.687Z",
   "count": 547,
   "entries": [
     {
@@ -27,7 +27,7 @@
     {
       "name": "RTX PRO 6000 Blackwell Workstation Edition",
       "dx12": 152,
-      "dx11": 335
+      "dx11": 333
     },
     {
       "name": "nVidia L40-48Q",
@@ -116,7 +116,7 @@
     },
     {
       "name": "RTX PRO 5000 Blackwell",
-      "dx12": 117,
+      "dx12": 116,
       "dx11": 307
     },
     {
@@ -336,7 +336,7 @@
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
-      "dx12": 91,
+      "dx12": 92,
       "dx11": 185
     },
     {
@@ -366,7 +366,7 @@
     },
     {
       "name": "Radeon RX 6800",
-      "dx12": 89,
+      "dx12": 90,
       "dx11": 211
     },
     {
@@ -804,14 +804,14 @@
       "dx11": 127
     },
     {
-      "name": "NVIDIA TITAN Xp",
-      "dx12": 68,
-      "dx11": 152
-    },
-    {
       "name": "GeForce RTX 3060",
       "dx12": 68,
       "dx11": 133
+    },
+    {
+      "name": "NVIDIA TITAN Xp",
+      "dx12": 68,
+      "dx11": 152
     },
     {
       "name": "LIANLI USB Display-60hz",
@@ -868,19 +868,24 @@
       "dx11": 107
     },
     {
-      "name": "GeForce GTX 1080 Ti",
-      "dx12": 66,
-      "dx11": 152
-    },
-    {
       "name": "RTX 2000 Ada Generation Laptop GPU",
       "dx12": 66,
       "dx11": 123
     },
     {
+      "name": "GeForce GTX 1080 Ti",
+      "dx12": 66,
+      "dx11": 152
+    },
+    {
       "name": "TITAN Xp COLLECTORS EDITION",
       "dx12": 66,
       "dx11": 156
+    },
+    {
+      "name": "Radeon PRO W7600",
+      "dx12": 66,
+      "dx11": 155
     },
     {
       "name": "Radeon RX 6800M",
@@ -901,11 +906,6 @@
       "name": "Intel Arc Pro B50",
       "dx12": 65,
       "dx11": 102
-    },
-    {
-      "name": "Radeon PRO W7600",
-      "dx12": 65,
-      "dx11": 155
     },
     {
       "name": "Radeon Pro Vega 56",
@@ -1067,14 +1067,14 @@
       "dx11": 72
     },
     {
-      "name": "RTX A2000 12GB",
-      "dx12": 59,
-      "dx11": 91
-    },
-    {
       "name": "Radeon RX 6650M",
       "dx12": 59,
       "dx11": 148
+    },
+    {
+      "name": "RTX A2000 12GB",
+      "dx12": 59,
+      "dx11": 91
     },
     {
       "name": "A10-12Q",
@@ -1202,7 +1202,7 @@
     },
     {
       "name": "RTX A2000",
-      "dx12": 55,
+      "dx12": 56,
       "dx11": 93
     },
     {
@@ -1242,7 +1242,7 @@
     },
     {
       "name": "GeForce RTX 2060",
-      "dx12": 53,
+      "dx12": 54,
       "dx11": 112
     },
     {
@@ -1455,14 +1455,14 @@
       "dx11": 146
     },
     {
-      "name": "RTX 2000 Ada Generation Embedded GPU",
-      "dx12": 48,
-      "dx11": 118
-    },
-    {
       "name": "GeForce RTX 2070 Super with Max-Q Design",
       "dx12": 48,
       "dx11": 110
+    },
+    {
+      "name": "RTX 2000 Ada Generation Embedded GPU",
+      "dx12": 48,
+      "dx11": 118
     },
     {
       "name": "Tesla V100-PCIE-16GB",
@@ -1485,14 +1485,14 @@
       "dx11": 93
     },
     {
-      "name": "GeForce RTX 2080 with Max-Q Design",
-      "dx12": 47,
-      "dx11": 113
-    },
-    {
       "name": "A40-48Q",
       "dx12": 47,
       "dx11": 88
+    },
+    {
+      "name": "GeForce RTX 2080 with Max-Q Design",
+      "dx12": 47,
+      "dx11": 113
     },
     {
       "name": "RTX A2000 Laptop GPU",
@@ -1821,12 +1821,12 @@
       "dx11": 96
     },
     {
-      "name": "Radeon Pro W5500",
+      "name": "Radeon RX 470/570",
       "dx12": 39,
       "dx11": 55
     },
     {
-      "name": "Radeon RX 470/570",
+      "name": "Radeon Pro W5500",
       "dx12": 39,
       "dx11": 55
     },
@@ -2523,11 +2523,11 @@
       "dx11": 52
     },
     {
-      "name": "Radeon 760M",
+      "name": "Radeon Ryzen 9 PRO 6950H",
       "dx11": 52
     },
     {
-      "name": "Radeon Ryzen 9 PRO 6950H",
+      "name": "Radeon 760M",
       "dx11": 52
     },
     {
