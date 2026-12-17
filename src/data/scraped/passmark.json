@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-16T16:43:35.433Z",
+  "scrapedAt": "2026-12-17T12:25:28.049Z",
   "count": 547,
   "entries": [
     {
@@ -460,14 +460,14 @@
       "dx11": 232
     },
     {
-      "name": "RTX 4000 SFF Ada Generation",
-      "dx12": 83,
-      "dx11": 169
-    },
-    {
       "name": "TITAN RTX",
       "dx12": 83,
       "dx11": 187
+    },
+    {
+      "name": "RTX 4000 SFF Ada Generation",
+      "dx12": 83,
+      "dx11": 169
     },
     {
       "name": "RTX 3500 Ada Generation Laptop GPU",
@@ -520,23 +520,23 @@
       "dx11": 283
     },
     {
-      "name": "Radeon RX 6850M XT",
-      "dx12": 81,
-      "dx11": 151
-    },
-    {
       "name": "RTX PRO 4500 Blackwell Server Edition",
       "dx12": 81
     },
     {
       "name": "RTX Spark N1X",
       "dx12": 80,
-      "dx11": 176
+      "dx11": 177
     },
     {
       "name": "RTX A5500",
       "dx12": 80,
       "dx11": 187
+    },
+    {
+      "name": "Radeon RX 6850M XT",
+      "dx12": 80,
+      "dx11": 151
     },
     {
       "name": "RTX A4500",
@@ -654,14 +654,14 @@
       "dx11": 103
     },
     {
-      "name": "GeForce RTX 2080 SUPER",
-      "dx12": 75,
-      "dx11": 168
-    },
-    {
       "name": "RTX A4500 Laptop GPU",
       "dx12": 75,
       "dx11": 132
+    },
+    {
+      "name": "GeForce RTX 2080 SUPER",
+      "dx12": 75,
+      "dx11": 168
     },
     {
       "name": "TITAN V",
@@ -746,7 +746,7 @@
     {
       "name": "Intel Arc B570",
       "dx12": 71,
-      "dx11": 111
+      "dx11": 110
     },
     {
       "name": "GeForce RTX 3080 Laptop GPU",
@@ -923,14 +923,14 @@
       "dx11": 86
     },
     {
-      "name": "Radeon RX 6700M",
-      "dx12": 65,
-      "dx11": 130
-    },
-    {
       "name": "Radeon RX 7600M XT",
       "dx12": 65,
       "dx11": 138
+    },
+    {
+      "name": "Radeon RX 6700M",
+      "dx12": 65,
+      "dx11": 130
     },
     {
       "name": "Radeon PRO W6600X",
@@ -973,11 +973,6 @@
       "dx11": 291
     },
     {
-      "name": "Radeon Pro VII",
-      "dx12": 63,
-      "dx11": 82
-    },
-    {
       "name": "RTX A3000 12GB Laptop GPU",
       "dx12": 63,
       "dx11": 107
@@ -1001,6 +996,11 @@
       "name": "Radeon RX 6650 XT",
       "dx12": 62,
       "dx11": 168
+    },
+    {
+      "name": "Radeon Pro VII",
+      "dx12": 62,
+      "dx11": 82
     },
     {
       "name": "GeForce RTX 3070 Laptop GPU",
@@ -1106,14 +1106,14 @@
       "dx11": 141
     },
     {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 245
-    },
-    {
       "name": "Radeon RX 6600S",
       "dx12": 58,
       "dx11": 121
+    },
+    {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 246
     },
     {
       "name": "GeForce RTX 3060 Laptop GPU",
@@ -1161,14 +1161,14 @@
       "dx11": 82
     },
     {
-      "name": "Radeon RX 6650M XT",
-      "dx12": 56,
-      "dx11": 164
-    },
-    {
       "name": "RTX A3000 Laptop GPU",
       "dx12": 56,
       "dx11": 102
+    },
+    {
+      "name": "Radeon RX 6650M XT",
+      "dx12": 56,
+      "dx11": 164
     },
     {
       "name": "Radeon RX 7600",
@@ -1608,14 +1608,14 @@
       "dx12": 45
     },
     {
-      "name": "Radeon RX 9060",
-      "dx12": 45,
-      "dx11": 181
-    },
-    {
       "name": "Quadro P4200 with Max-Q Design",
       "dx12": 44,
       "dx11": 87
+    },
+    {
+      "name": "Radeon RX 9060",
+      "dx12": 44,
+      "dx11": 181
     },
     {
       "name": "Radeon R9 Fury X",
@@ -2156,13 +2156,13 @@
       "dx11": 72
     },
     {
+      "name": "Radeon R9 380",
+      "dx12": 32
+    },
+    {
       "name": "NVIDIA T600 Laptop GPU",
       "dx12": 32,
       "dx11": 51
-    },
-    {
-      "name": "Radeon R9 380",
-      "dx12": 32
     },
     {
       "name": "FirePro W9000",
