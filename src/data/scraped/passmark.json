@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-17T12:25:28.049Z",
+  "scrapedAt": "2026-12-18T12:00:21.302Z",
   "count": 547,
   "entries": [
     {
@@ -100,14 +100,14 @@
       "dx11": 237
     },
     {
-      "name": "RTX PRO 4500 Blackwell",
-      "dx12": 120,
-      "dx11": 311
-    },
-    {
       "name": "GeForce RTX 4070 Ti SUPER",
       "dx12": 120,
       "dx11": 277
+    },
+    {
+      "name": "RTX PRO 4500 Blackwell",
+      "dx12": 120,
+      "dx11": 311
     },
     {
       "name": "RTX PRO 4000 Blackwell SFF Edition",
@@ -251,7 +251,7 @@
     },
     {
       "name": "RTX 6000 Ada Generation",
-      "dx12": 99,
+      "dx12": 100,
       "dx11": 283
     },
     {
@@ -450,14 +450,14 @@
       "dx11": 183
     },
     {
-      "name": "RTX A5500 Laptop GPU",
-      "dx12": 84,
-      "dx11": 131
-    },
-    {
       "name": "Radeon RX 7700 XT",
       "dx12": 84,
       "dx11": 232
+    },
+    {
+      "name": "RTX A5500 Laptop GPU",
+      "dx12": 84,
+      "dx11": 131
     },
     {
       "name": "TITAN RTX",
@@ -520,6 +520,11 @@
       "dx11": 283
     },
     {
+      "name": "RTX A5500",
+      "dx12": 81,
+      "dx11": 184
+    },
+    {
       "name": "RTX PRO 4500 Blackwell Server Edition",
       "dx12": 81
     },
@@ -527,11 +532,6 @@
       "name": "RTX Spark N1X",
       "dx12": 80,
       "dx11": 177
-    },
-    {
-      "name": "RTX A5500",
-      "dx12": 80,
-      "dx11": 187
     },
     {
       "name": "Radeon RX 6850M XT",
@@ -594,14 +594,14 @@
       "dx11": 118
     },
     {
-      "name": "Radeon RX 9070 XT",
-      "dx12": 77,
-      "dx11": 295
-    },
-    {
       "name": "RTX PRO 5000 72GB Blackwell",
       "dx12": 77,
       "dx11": 279
+    },
+    {
+      "name": "Radeon RX 9070 XT",
+      "dx12": 77,
+      "dx11": 295
     },
     {
       "name": "Intel Arc Pro B60",
@@ -943,14 +943,14 @@
       "dx11": 72
     },
     {
-      "name": "GeForce RTX 5050",
-      "dx12": 64,
-      "dx11": 152
-    },
-    {
       "name": "GRID RTX6000-6Q",
       "dx12": 64,
       "dx11": 237
+    },
+    {
+      "name": "GeForce RTX 5050",
+      "dx12": 64,
+      "dx11": 152
     },
     {
       "name": "Tesla V100-SXM2-16GB",
@@ -1091,6 +1091,11 @@
       "dx11": 139
     },
     {
+      "name": "Quadro RTX 5000",
+      "dx12": 58,
+      "dx11": 141
+    },
+    {
       "name": "Radeon RX 9060 XT 16GB",
       "dx12": 58,
       "dx11": 185
@@ -1101,19 +1106,14 @@
       "dx11": 86
     },
     {
-      "name": "Quadro RTX 5000",
+      "name": "Radeon RX 9070 GRE",
       "dx12": 58,
-      "dx11": 141
+      "dx11": 246
     },
     {
       "name": "Radeon RX 6600S",
       "dx12": 58,
       "dx11": 121
-    },
-    {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 246
     },
     {
       "name": "GeForce RTX 3060 Laptop GPU",
@@ -1455,14 +1455,14 @@
       "dx11": 146
     },
     {
-      "name": "GeForce RTX 2070 Super with Max-Q Design",
-      "dx12": 48,
-      "dx11": 110
-    },
-    {
       "name": "RTX 2000 Ada Generation Embedded GPU",
       "dx12": 48,
       "dx11": 118
+    },
+    {
+      "name": "GeForce RTX 2070 Super with Max-Q Design",
+      "dx12": 48,
+      "dx11": 109
     },
     {
       "name": "Tesla V100-PCIE-16GB",
@@ -1589,14 +1589,14 @@
       "dx11": 64
     },
     {
-      "name": "Quadro P5000",
-      "dx12": 45,
-      "dx11": 101
-    },
-    {
       "name": "Intel Arc B370 GPU",
       "dx12": 45,
       "dx11": 65
+    },
+    {
+      "name": "Quadro P5000",
+      "dx12": 45,
+      "dx11": 101
     },
     {
       "name": "GeForce RTX 2070 with Max-Q Design",
@@ -1910,7 +1910,7 @@
     {
       "name": "Quadro P3200 with Max-Q Design",
       "dx12": 37,
-      "dx11": 62
+      "dx11": 63
     },
     {
       "name": "A40",
@@ -2491,11 +2491,11 @@
       "dx11": 60
     },
     {
-      "name": "CMP 50HX",
-      "dx11": 58
+      "name": "P104-100",
+      "dx11": 59
     },
     {
-      "name": "P104-100",
+      "name": "CMP 50HX",
       "dx11": 58
     },
     {

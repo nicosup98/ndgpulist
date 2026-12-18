@@ -39,7 +39,7 @@
       "bestReportedTier": "platinum",
       "score": 0.77,
       "confidence": "strong",
-      "totalReports": 2830
+      "totalReports": 2833
     },
     "opengpubenchmarks": {
       "gameId": "cyberpunk_2077_benchmark",
@@ -218,7 +218,7 @@
       "bestReportedTier": "platinum",
       "score": 0.79,
       "confidence": "strong",
-      "totalReports": 1483
+      "totalReports": 1487
     }
   },
   {
@@ -263,7 +263,7 @@
       "bestReportedTier": "platinum",
       "score": 0.84,
       "confidence": "strong",
-      "totalReports": 1538
+      "totalReports": 1541
     }
   },
   {
@@ -302,7 +302,7 @@
       "bestReportedTier": "platinum",
       "score": 0.81,
       "confidence": "strong",
-      "totalReports": 2197
+      "totalReports": 2203
     }
   },
   {
@@ -346,7 +346,7 @@
       "bestReportedTier": "platinum",
       "score": 0.81,
       "confidence": "strong",
-      "totalReports": 364
+      "totalReports": 365
     }
   },
   {
@@ -479,7 +479,7 @@
       "bestReportedTier": "platinum",
       "score": 0.61,
       "confidence": "strong",
-      "totalReports": 908
+      "totalReports": 910
     }
   },
   {
@@ -568,7 +568,7 @@
       "bestReportedTier": "platinum",
       "score": 0.77,
       "confidence": "strong",
-      "totalReports": 147
+      "totalReports": 148
     }
   },
   {
@@ -608,7 +608,7 @@
       "bestReportedTier": "platinum",
       "score": 0.72,
       "confidence": "strong",
-      "totalReports": 2289
+      "totalReports": 2290
     }
   },
   {
@@ -775,9 +775,9 @@
       "tier": "gold",
       "trendingTier": "platinum",
       "bestReportedTier": "platinum",
-      "score": 0.7,
+      "score": 0.69,
       "confidence": "strong",
-      "totalReports": 364
+      "totalReports": 365
     }
   },
   {
@@ -953,7 +953,7 @@
       "bestReportedTier": "platinum",
       "score": 0.82,
       "confidence": "strong",
-      "totalReports": 1670
+      "totalReports": 1673
     }
   }
 ]
