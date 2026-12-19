@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-18T12:00:21.302Z",
+  "scrapedAt": "2026-12-19T11:31:19.800Z",
   "count": 547,
   "entries": [
     {
@@ -150,14 +150,14 @@
       "dx11": 139
     },
     {
-      "name": "RTX 5000 Ada Generation",
-      "dx12": 112,
-      "dx11": 271
-    },
-    {
       "name": "Radeon RX 7900 XT",
       "dx12": 112,
       "dx11": 341
+    },
+    {
+      "name": "RTX 5000 Ada Generation",
+      "dx12": 112,
+      "dx11": 271
     },
     {
       "name": "Radeon RX 7900 GRE",
@@ -312,7 +312,7 @@
     {
       "name": "RTX PRO 4000 Blackwell",
       "dx12": 93,
-      "dx11": 261
+      "dx11": 262
     },
     {
       "name": "Radeon PRO W7800",
@@ -456,7 +456,7 @@
     },
     {
       "name": "RTX A5500 Laptop GPU",
-      "dx12": 84,
+      "dx12": 83,
       "dx11": 131
     },
     {
@@ -898,14 +898,14 @@
       "dx11": 137
     },
     {
-      "name": "Quadro RTX 6000",
-      "dx12": 65,
-      "dx11": 172
-    },
-    {
       "name": "Intel Arc Pro B50",
       "dx12": 65,
       "dx11": 102
+    },
+    {
+      "name": "Quadro RTX 6000",
+      "dx12": 65,
+      "dx11": 172
     },
     {
       "name": "Radeon Pro Vega 56",
@@ -1091,14 +1091,14 @@
       "dx11": 139
     },
     {
-      "name": "Quadro RTX 5000",
-      "dx12": 58,
-      "dx11": 141
-    },
-    {
       "name": "Radeon RX 9060 XT 16GB",
       "dx12": 58,
       "dx11": 185
+    },
+    {
+      "name": "Quadro RTX 5000",
+      "dx12": 58,
+      "dx11": 141
     },
     {
       "name": "GeForce RTX 3050 OEM",
@@ -1285,14 +1285,14 @@
       "dx11": 107
     },
     {
-      "name": "Quadro RTX 4000",
-      "dx12": 52,
-      "dx11": 127
-    },
-    {
       "name": "RTX A1000 6GB Laptop GPU",
       "dx12": 52,
       "dx11": 63
+    },
+    {
+      "name": "Quadro RTX 4000",
+      "dx12": 52,
+      "dx11": 127
     },
     {
       "name": "Quadro P6000",
@@ -2156,13 +2156,13 @@
       "dx11": 72
     },
     {
-      "name": "Radeon R9 380",
-      "dx12": 32
-    },
-    {
       "name": "NVIDIA T600 Laptop GPU",
       "dx12": 32,
       "dx11": 51
+    },
+    {
+      "name": "Radeon R9 380",
+      "dx12": 32
     },
     {
       "name": "FirePro W9000",
