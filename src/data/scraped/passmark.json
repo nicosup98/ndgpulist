@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-19T11:31:19.800Z",
+  "scrapedAt": "2026-12-20T11:40:32.518Z",
   "count": 547,
   "entries": [
     {
@@ -142,7 +142,7 @@
     {
       "name": "GeForce RTX 4090 D",
       "dx12": 114,
-      "dx11": 287
+      "dx11": 289
     },
     {
       "name": "Inspiration CG620 MxGPU",
@@ -1086,19 +1086,24 @@
       "dx11": 83
     },
     {
+      "name": "Radeon RX 6600S",
+      "dx12": 58,
+      "dx11": 123
+    },
+    {
       "name": "OrayIddDriver Device",
       "dx12": 58,
       "dx11": 139
     },
     {
-      "name": "Radeon RX 9060 XT 16GB",
-      "dx12": 58,
-      "dx11": 185
-    },
-    {
       "name": "Quadro RTX 5000",
       "dx12": 58,
       "dx11": 141
+    },
+    {
+      "name": "Radeon RX 9060 XT 16GB",
+      "dx12": 58,
+      "dx11": 185
     },
     {
       "name": "GeForce RTX 3050 OEM",
@@ -1109,11 +1114,6 @@
       "name": "Radeon RX 9070 GRE",
       "dx12": 58,
       "dx11": 246
-    },
-    {
-      "name": "Radeon RX 6600S",
-      "dx12": 58,
-      "dx11": 121
     },
     {
       "name": "GeForce RTX 3060 Laptop GPU",
@@ -1282,7 +1282,7 @@
     {
       "name": "GeForce GTX 1070 Ti",
       "dx12": 53,
-      "dx11": 107
+      "dx11": 106
     },
     {
       "name": "RTX A1000 6GB Laptop GPU",
@@ -1782,14 +1782,14 @@
       "dx11": 54
     },
     {
-      "name": "GeForce RTX 2060 with Max-Q Design",
-      "dx12": 39,
-      "dx11": 79
-    },
-    {
       "name": "Radeon R9 390",
       "dx12": 39,
       "dx11": 55
+    },
+    {
+      "name": "GeForce RTX 2060 with Max-Q Design",
+      "dx12": 39,
+      "dx11": 79
     },
     {
       "name": "Quadro P4200",
@@ -1985,14 +1985,14 @@
       "dx12": 35
     },
     {
-      "name": "Quadro RTX 3000 with Max-Q Design",
-      "dx12": 35,
-      "dx11": 66
-    },
-    {
       "name": "Quadro P2200",
       "dx12": 35,
       "dx11": 69
+    },
+    {
+      "name": "Quadro RTX 3000 with Max-Q Design",
+      "dx12": 35,
+      "dx11": 66
     },
     {
       "name": "Ryzen 9 4900HS with Radeon Graphics",
@@ -2156,13 +2156,13 @@
       "dx11": 72
     },
     {
+      "name": "Radeon R9 380",
+      "dx12": 32
+    },
+    {
       "name": "NVIDIA T600 Laptop GPU",
       "dx12": 32,
       "dx11": 51
-    },
-    {
-      "name": "Radeon R9 380",
-      "dx12": 32
     },
     {
       "name": "FirePro W9000",
