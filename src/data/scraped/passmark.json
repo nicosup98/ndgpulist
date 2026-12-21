@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-20T11:40:32.518Z",
+  "scrapedAt": "2026-12-21T14:18:55.350Z",
   "count": 547,
   "entries": [
     {
@@ -100,14 +100,14 @@
       "dx11": 237
     },
     {
-      "name": "GeForce RTX 4070 Ti SUPER",
-      "dx12": 120,
-      "dx11": 277
-    },
-    {
       "name": "RTX PRO 4500 Blackwell",
       "dx12": 120,
       "dx11": 311
+    },
+    {
+      "name": "GeForce RTX 4070 Ti SUPER",
+      "dx12": 120,
+      "dx11": 277
     },
     {
       "name": "RTX PRO 4000 Blackwell SFF Edition",
@@ -310,6 +310,11 @@
       "dx11": 183
     },
     {
+      "name": "Radeon 8065S",
+      "dx12": 93,
+      "dx11": 172
+    },
+    {
       "name": "RTX PRO 4000 Blackwell",
       "dx12": 93,
       "dx11": 262
@@ -328,11 +333,6 @@
       "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
       "dx12": 92,
       "dx11": 211
-    },
-    {
-      "name": "Radeon 8065S",
-      "dx12": 92,
-      "dx11": 171
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
@@ -490,11 +490,6 @@
       "dx11": 193
     },
     {
-      "name": "JZFSDisplayDriver Device",
-      "dx12": 82,
-      "dx11": 222
-    },
-    {
       "name": "RTX PRO 2000 Blackwell Embedded GPU",
       "dx12": 82,
       "dx11": 166
@@ -510,14 +505,14 @@
       "dx11": 180
     },
     {
+      "name": "Radeon AI PRO R9700",
+      "dx12": 81,
+      "dx11": 284
+    },
+    {
       "name": "Radeon RX 6750 GRE 12GB",
       "dx12": 81,
       "dx11": 171
-    },
-    {
-      "name": "Radeon AI PRO R9700",
-      "dx12": 81,
-      "dx11": 283
     },
     {
       "name": "RTX A5500",
@@ -572,6 +567,11 @@
       "name": "L40S",
       "dx12": 78,
       "dx11": 217
+    },
+    {
+      "name": "JZFSDisplayDriver Device",
+      "dx12": 78,
+      "dx11": 232
     },
     {
       "name": "Intel Arc B580",
@@ -830,7 +830,7 @@
     },
     {
       "name": "Radeon RX 7600 XT",
-      "dx12": 67,
+      "dx12": 68,
       "dx11": 168
     },
     {
@@ -1300,14 +1300,14 @@
       "dx11": 130
     },
     {
-      "name": "RTX A2000 8GB Laptop GPU",
-      "dx12": 52,
-      "dx11": 70
-    },
-    {
       "name": "L4",
       "dx12": 52,
       "dx11": 93
+    },
+    {
+      "name": "RTX A2000 8GB Laptop GPU",
+      "dx12": 52,
+      "dx11": 70
     },
     {
       "name": "Tesla P100-PCIE-12GB",
@@ -1472,7 +1472,7 @@
     {
       "name": "Intel Arc B390 GPU",
       "dx12": 48,
-      "dx11": 70
+      "dx11": 71
     },
     {
       "name": "Radeon R9 Fury + Fury X",
@@ -1787,14 +1787,14 @@
       "dx11": 55
     },
     {
-      "name": "GeForce RTX 2060 with Max-Q Design",
-      "dx12": 39,
-      "dx11": 79
-    },
-    {
       "name": "Quadro P4200",
       "dx12": 39,
       "dx11": 77
+    },
+    {
+      "name": "GeForce RTX 2060 with Max-Q Design",
+      "dx12": 39,
+      "dx11": 79
     },
     {
       "name": "FirePro W9100",
@@ -2535,11 +2535,11 @@
       "dx11": 52
     },
     {
-      "name": "Radeon TM",
+      "name": "Tesla M6",
       "dx11": 52
     },
     {
-      "name": "Tesla M6",
+      "name": "Radeon TM",
       "dx11": 52
     },
     {
