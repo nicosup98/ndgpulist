@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-21T14:18:55.350Z",
+  "scrapedAt": "2026-12-22T13:31:26.864Z",
   "count": 547,
   "entries": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "name": "RTX 5000 Ada Generation",
-      "dx12": 112,
+      "dx12": 111,
       "dx11": 271
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
-      "dx12": 109,
+      "dx12": 110,
       "dx11": 286
     },
     {
@@ -240,6 +240,11 @@
       "dx11": 234
     },
     {
+      "name": "RTX 6000 Ada Generation",
+      "dx12": 100,
+      "dx11": 283
+    },
+    {
       "name": "Radeon RX 6800 XT",
       "dx12": 100,
       "dx11": 265
@@ -248,11 +253,6 @@
       "name": "NVIDIA A10",
       "dx12": 100,
       "dx11": 152
-    },
-    {
-      "name": "RTX 6000 Ada Generation",
-      "dx12": 100,
-      "dx11": 283
     },
     {
       "name": "GeForce RTX 3080",
@@ -285,14 +285,14 @@
       "dx11": 290
     },
     {
-      "name": "Intel Arc Pro B70",
-      "dx12": 97,
-      "dx11": 141
-    },
-    {
       "name": "Radeon RX 7800 XT",
       "dx12": 96,
       "dx11": 250
+    },
+    {
+      "name": "Intel Arc Pro B70",
+      "dx12": 96,
+      "dx11": 143
     },
     {
       "name": "GeForce RTX 4080 Laptop GPU",
@@ -305,14 +305,14 @@
       "dx11": 212
     },
     {
+      "name": "Radeon 8065S",
+      "dx12": 94,
+      "dx11": 172
+    },
+    {
       "name": "AicUsbDisplay Device",
       "dx12": 94,
       "dx11": 183
-    },
-    {
-      "name": "Radeon 8065S",
-      "dx12": 93,
-      "dx11": 172
     },
     {
       "name": "RTX PRO 4000 Blackwell",
@@ -507,7 +507,7 @@
     {
       "name": "Radeon AI PRO R9700",
       "dx12": 81,
-      "dx11": 284
+      "dx11": 283
     },
     {
       "name": "Radeon RX 6750 GRE 12GB",
@@ -594,14 +594,14 @@
       "dx11": 118
     },
     {
-      "name": "RTX PRO 5000 72GB Blackwell",
-      "dx12": 77,
-      "dx11": 279
-    },
-    {
       "name": "Radeon RX 9070 XT",
       "dx12": 77,
       "dx11": 295
+    },
+    {
+      "name": "RTX PRO 5000 72GB Blackwell",
+      "dx12": 77,
+      "dx11": 279
     },
     {
       "name": "Intel Arc Pro B60",
@@ -744,14 +744,14 @@
       "dx11": 171
     },
     {
-      "name": "Intel Arc B570",
-      "dx12": 71,
-      "dx11": 110
-    },
-    {
       "name": "GeForce RTX 3080 Laptop GPU",
       "dx12": 71,
       "dx11": 145
+    },
+    {
+      "name": "Intel Arc B570",
+      "dx12": 71,
+      "dx11": 110
     },
     {
       "name": "GeForce RTX 3070 Ti Laptop GPU",
@@ -915,17 +915,17 @@
     {
       "name": "GeForce RTX 5050 Laptop GPU",
       "dx12": 65,
-      "dx11": 126
-    },
-    {
-      "name": "Radeon RX Vega 64",
-      "dx12": 65,
-      "dx11": 86
+      "dx11": 125
     },
     {
       "name": "Radeon RX 7600M XT",
       "dx12": 65,
       "dx11": 138
+    },
+    {
+      "name": "Radeon RX Vega 64",
+      "dx12": 65,
+      "dx11": 86
     },
     {
       "name": "Radeon RX 6700M",
@@ -1535,6 +1535,11 @@
       "dx11": 83
     },
     {
+      "name": "GeForce RTX 3050 A Laptop GPU",
+      "dx12": 46,
+      "dx11": 89
+    },
+    {
       "name": "Radeon PRO W7500",
       "dx12": 46,
       "dx11": 125
@@ -1543,11 +1548,6 @@
       "name": "GeForce RTX 3050 4GB Laptop GPU",
       "dx12": 46,
       "dx11": 71
-    },
-    {
-      "name": "GeForce RTX 3050 A Laptop GPU",
-      "dx12": 46,
-      "dx11": 89
     },
     {
       "name": "Radeon Pro Duo",
@@ -1648,14 +1648,14 @@
       "dx11": 78
     },
     {
-      "name": "Radeon RX 6550M",
-      "dx12": 43,
-      "dx11": 78
-    },
-    {
       "name": "Quadro RTX 3000",
       "dx12": 43,
       "dx11": 83
+    },
+    {
+      "name": "Radeon RX 6550M",
+      "dx12": 43,
+      "dx11": 78
     },
     {
       "name": "Radeon RX 580",
@@ -2236,13 +2236,13 @@
       "dx11": 71
     },
     {
+      "name": "Tesla K40c",
+      "dx12": 31
+    },
+    {
       "name": "GeForce GTX 1060 with Max-Q Design",
       "dx12": 31,
       "dx11": 59
-    },
-    {
-      "name": "Tesla K40c",
-      "dx12": 31
     },
     {
       "name": "Intel Arc Pro 140T GPU",
