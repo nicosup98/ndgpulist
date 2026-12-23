@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-22T13:31:26.864Z",
+  "scrapedAt": "2026-12-23T13:09:01.751Z",
   "count": 547,
   "entries": [
     {
@@ -405,11 +405,6 @@
       "dx11": 182
     },
     {
-      "name": "Radeon PRO W6800",
-      "dx12": 86,
-      "dx11": 208
-    },
-    {
       "name": "GeForce RTX 3080 Ti Laptop GPU",
       "dx12": 86,
       "dx11": 160
@@ -418,6 +413,11 @@
       "name": "Radeon Pro Vega II",
       "dx12": 86,
       "dx11": 95
+    },
+    {
+      "name": "Radeon PRO W6800",
+      "dx12": 86,
+      "dx11": 208
     },
     {
       "name": "Radeon Pro V620 MxGPU",
@@ -830,7 +830,7 @@
     },
     {
       "name": "Radeon RX 7600 XT",
-      "dx12": 68,
+      "dx12": 67,
       "dx11": 168
     },
     {
@@ -1101,14 +1101,14 @@
       "dx11": 141
     },
     {
-      "name": "Radeon RX 9060 XT 16GB",
-      "dx12": 58,
-      "dx11": 185
-    },
-    {
       "name": "GeForce RTX 3050 OEM",
       "dx12": 58,
       "dx11": 86
+    },
+    {
+      "name": "Radeon RX 9060 XT 16GB",
+      "dx12": 58,
+      "dx11": 185
     },
     {
       "name": "Radeon RX 9070 GRE",
