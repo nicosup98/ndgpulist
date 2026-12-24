@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-23T13:09:01.751Z",
+  "scrapedAt": "2026-12-24T13:17:24.496Z",
   "count": 547,
   "entries": [
     {
@@ -315,14 +315,14 @@
       "dx11": 183
     },
     {
-      "name": "RTX PRO 4000 Blackwell",
-      "dx12": 93,
-      "dx11": 262
-    },
-    {
       "name": "Radeon PRO W7800",
       "dx12": 93,
       "dx11": 304
+    },
+    {
+      "name": "RTX PRO 4000 Blackwell",
+      "dx12": 93,
+      "dx11": 262
     },
     {
       "name": "RTX 4000 Ada Generation",
@@ -580,7 +580,7 @@
     },
     {
       "name": "RTX PRO 2000 Blackwell Generation Laptop GPU",
-      "dx12": 78,
+      "dx12": 77,
       "dx11": 140
     },
     {
@@ -844,14 +844,14 @@
       "dx11": 95
     },
     {
-      "name": "Radeon RX 7600S",
-      "dx12": 67,
-      "dx11": 140
-    },
-    {
       "name": "RTX 2000E Ada Generation",
       "dx12": 67,
       "dx11": 117
+    },
+    {
+      "name": "Radeon RX 7600S",
+      "dx12": 67,
+      "dx11": 140
     },
     {
       "name": "RTX PRO 500 Blackwell Generation Laptop GPU",
@@ -1176,14 +1176,14 @@
       "dx11": 172
     },
     {
-      "name": "Radeon RX 9060 XT 8GB",
-      "dx12": 56,
-      "dx11": 186
-    },
-    {
       "name": "Quadro RTX 5000 (Mobile)",
       "dx12": 56,
       "dx11": 121
+    },
+    {
+      "name": "Radeon RX 9060 XT 8GB",
+      "dx12": 56,
+      "dx11": 186
     },
     {
       "name": "MrIdd Device",
@@ -2146,14 +2146,14 @@
       "dx11": 60
     },
     {
-      "name": "Quadro T2000 with Max-Q Design",
-      "dx12": 32,
-      "dx11": 53
-    },
-    {
       "name": "Radeon 880M",
       "dx12": 32,
       "dx11": 72
+    },
+    {
+      "name": "Quadro T2000 with Max-Q Design",
+      "dx12": 32,
+      "dx11": 53
     },
     {
       "name": "Radeon R9 380",
@@ -2354,11 +2354,6 @@
       "dx11": 47
     },
     {
-      "name": "Quadro M5000M",
-      "dx12": 29,
-      "dx11": 54
-    },
-    {
       "name": "Radeon 780M",
       "dx12": 29,
       "dx11": 65
@@ -2371,6 +2366,11 @@
     {
       "name": "T550 Laptop GPU",
       "dx12": 29
+    },
+    {
+      "name": "Quadro M5000M",
+      "dx12": 29,
+      "dx11": 54
     },
     {
       "name": "CMP 30HX",
