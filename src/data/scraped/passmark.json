@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-24T13:17:24.496Z",
+  "scrapedAt": "2026-12-25T13:06:11.255Z",
   "count": 547,
   "entries": [
     {
@@ -315,14 +315,14 @@
       "dx11": 183
     },
     {
-      "name": "Radeon PRO W7800",
-      "dx12": 93,
-      "dx11": 304
-    },
-    {
       "name": "RTX PRO 4000 Blackwell",
       "dx12": 93,
       "dx11": 262
+    },
+    {
+      "name": "Radeon PRO W7800",
+      "dx12": 93,
+      "dx11": 304
     },
     {
       "name": "RTX 4000 Ada Generation",
@@ -814,14 +814,14 @@
       "dx11": 152
     },
     {
-      "name": "LIANLI USB Display-60hz",
-      "dx12": 68,
-      "dx11": 229
-    },
-    {
       "name": "Radeon RX 7700S",
       "dx12": 68,
       "dx11": 136
+    },
+    {
+      "name": "LIANLI USB Display-60hz",
+      "dx12": 68,
+      "dx11": 229
     },
     {
       "name": "Radeon RX 5700 XT 50th Anniversary",
@@ -878,12 +878,12 @@
       "dx11": 123
     },
     {
-      "name": "Radeon PRO W7600",
+      "name": "TITAN Xp COLLECTORS EDITION",
       "dx12": 66,
       "dx11": 156
     },
     {
-      "name": "TITAN Xp COLLECTORS EDITION",
+      "name": "Radeon PRO W7600",
       "dx12": 66,
       "dx11": 156
     },
@@ -1091,14 +1091,14 @@
       "dx11": 123
     },
     {
-      "name": "OrayIddDriver Device",
-      "dx12": 58,
-      "dx11": 139
-    },
-    {
       "name": "Quadro RTX 5000",
       "dx12": 58,
       "dx11": 141
+    },
+    {
+      "name": "OrayIddDriver Device",
+      "dx12": 58,
+      "dx11": 139
     },
     {
       "name": "GeForce RTX 3050 OEM",
@@ -1693,6 +1693,11 @@
       "dx11": 102
     },
     {
+      "name": "Radeon RX 9050 4GB",
+      "dx12": 42,
+      "dx11": 100
+    },
+    {
       "name": "L40S-12Q",
       "dx12": 42,
       "dx11": 64
@@ -1715,11 +1720,6 @@
       "name": "Radeon RX 7600M",
       "dx12": 41,
       "dx11": 107
-    },
-    {
-      "name": "Radeon RX 9050 4GB",
-      "dx12": 41,
-      "dx11": 100
     },
     {
       "name": "Radeon RX 480",
@@ -2611,11 +2611,11 @@
       "dx11": 48
     },
     {
-      "name": "Radeon Pro 5300",
+      "name": "Ryzen 9 6900HX with Radeon Graphics",
       "dx11": 48
     },
     {
-      "name": "Ryzen 9 6900HX with Radeon Graphics",
+      "name": "Radeon Pro 5300",
       "dx11": 48
     },
     {
