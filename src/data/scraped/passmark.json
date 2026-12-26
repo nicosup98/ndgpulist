@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-25T13:06:11.255Z",
+  "scrapedAt": "2026-12-26T12:29:01.345Z",
   "count": 547,
   "entries": [
     {
@@ -101,7 +101,7 @@
     },
     {
       "name": "RTX PRO 4500 Blackwell",
-      "dx12": 120,
+      "dx12": 121,
       "dx11": 311
     },
     {
@@ -751,7 +751,7 @@
     {
       "name": "Intel Arc B570",
       "dx12": 71,
-      "dx11": 110
+      "dx11": 111
     },
     {
       "name": "GeForce RTX 3070 Ti Laptop GPU",
@@ -1648,14 +1648,14 @@
       "dx11": 78
     },
     {
-      "name": "Quadro RTX 3000",
-      "dx12": 43,
-      "dx11": 83
-    },
-    {
       "name": "Radeon RX 6550M",
       "dx12": 43,
       "dx11": 78
+    },
+    {
+      "name": "Quadro RTX 3000",
+      "dx12": 43,
+      "dx11": 83
     },
     {
       "name": "Radeon RX 580",
@@ -1782,11 +1782,6 @@
       "dx11": 54
     },
     {
-      "name": "Radeon R9 390",
-      "dx12": 39,
-      "dx11": 55
-    },
-    {
       "name": "Quadro P4200",
       "dx12": 39,
       "dx11": 77
@@ -1795,6 +1790,11 @@
       "name": "GeForce RTX 2060 with Max-Q Design",
       "dx12": 39,
       "dx11": 79
+    },
+    {
+      "name": "Radeon R9 390",
+      "dx12": 39,
+      "dx11": 55
     },
     {
       "name": "FirePro W9100",
@@ -2345,13 +2345,13 @@
       "dx11": 47
     },
     {
-      "name": "Radeon Pro 5500M",
-      "dx12": 29
-    },
-    {
       "name": "Quadro T1000",
       "dx12": 29,
       "dx11": 47
+    },
+    {
+      "name": "Radeon Pro 5500M",
+      "dx12": 29
     },
     {
       "name": "Radeon 780M",
@@ -2364,10 +2364,6 @@
       "dx11": 65
     },
     {
-      "name": "T550 Laptop GPU",
-      "dx12": 29
-    },
-    {
       "name": "Quadro M5000M",
       "dx12": 29,
       "dx11": 54
@@ -2376,6 +2372,10 @@
       "name": "CMP 30HX",
       "dx12": 29,
       "dx11": 81
+    },
+    {
+      "name": "T550 Laptop GPU",
+      "dx12": 29
     },
     {
       "name": "Tesla V100-PCIE-32GB",
