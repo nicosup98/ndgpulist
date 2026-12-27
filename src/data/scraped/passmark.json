@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-26T12:29:01.345Z",
+  "scrapedAt": "2026-12-27T12:42:13.505Z",
   "count": 547,
   "entries": [
     {
@@ -564,14 +564,14 @@
       "dx11": 161
     },
     {
+      "name": "JZFSDisplayDriver Device",
+      "dx12": 78,
+      "dx11": 224
+    },
+    {
       "name": "L40S",
       "dx12": 78,
       "dx11": 217
-    },
-    {
-      "name": "JZFSDisplayDriver Device",
-      "dx12": 78,
-      "dx11": 232
     },
     {
       "name": "Intel Arc B580",
@@ -814,14 +814,14 @@
       "dx11": 152
     },
     {
-      "name": "Radeon RX 7700S",
-      "dx12": 68,
-      "dx11": 136
-    },
-    {
       "name": "LIANLI USB Display-60hz",
       "dx12": 68,
       "dx11": 229
+    },
+    {
+      "name": "Radeon RX 7700S",
+      "dx12": 68,
+      "dx11": 136
     },
     {
       "name": "Radeon RX 5700 XT 50th Anniversary",
@@ -1091,14 +1091,14 @@
       "dx11": 123
     },
     {
-      "name": "Quadro RTX 5000",
-      "dx12": 58,
-      "dx11": 141
-    },
-    {
       "name": "OrayIddDriver Device",
       "dx12": 58,
       "dx11": 139
+    },
+    {
+      "name": "Quadro RTX 5000",
+      "dx12": 58,
+      "dx11": 141
     },
     {
       "name": "GeForce RTX 3050 OEM",
@@ -1648,14 +1648,14 @@
       "dx11": 78
     },
     {
-      "name": "Radeon RX 6550M",
-      "dx12": 43,
-      "dx11": 78
-    },
-    {
       "name": "Quadro RTX 3000",
       "dx12": 43,
       "dx11": 83
+    },
+    {
+      "name": "Radeon RX 6550M",
+      "dx12": 43,
+      "dx11": 78
     },
     {
       "name": "Radeon RX 580",
@@ -1688,14 +1688,14 @@
       "dx11": 91
     },
     {
-      "name": "GeForce GTX 1080 with Max-Q Design",
-      "dx12": 42,
-      "dx11": 102
-    },
-    {
       "name": "Radeon RX 9050 4GB",
       "dx12": 42,
       "dx11": 100
+    },
+    {
+      "name": "GeForce GTX 1080 with Max-Q Design",
+      "dx12": 42,
+      "dx11": 103
     },
     {
       "name": "L40S-12Q",
@@ -1913,6 +1913,11 @@
       "dx11": 63
     },
     {
+      "name": "Tesla P4",
+      "dx12": 37,
+      "dx11": 66
+    },
+    {
       "name": "A40",
       "dx12": 37,
       "dx11": 79
@@ -1921,11 +1926,6 @@
       "name": "L40S-6Q",
       "dx12": 37,
       "dx11": 72
-    },
-    {
-      "name": "Tesla P4",
-      "dx12": 36,
-      "dx11": 66
     },
     {
       "name": "A10-8Q",
