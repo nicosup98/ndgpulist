@@ -39,7 +39,7 @@
       "bestReportedTier": "platinum",
       "score": 0.77,
       "confidence": "strong",
-      "totalReports": 2833
+      "totalReports": 2839
     },
     "opengpubenchmarks": {
       "gameId": "cyberpunk_2077_benchmark",
@@ -174,7 +174,7 @@
       "bestReportedTier": "platinum",
       "score": 0.72,
       "confidence": "strong",
-      "totalReports": 2088
+      "totalReports": 2093
     }
   },
   {
@@ -218,7 +218,7 @@
       "bestReportedTier": "platinum",
       "score": 0.79,
       "confidence": "strong",
-      "totalReports": 1488
+      "totalReports": 1495
     }
   },
   {
@@ -263,7 +263,7 @@
       "bestReportedTier": "platinum",
       "score": 0.84,
       "confidence": "strong",
-      "totalReports": 1541
+      "totalReports": 1542
     }
   },
   {
@@ -302,7 +302,7 @@
       "bestReportedTier": "platinum",
       "score": 0.81,
       "confidence": "strong",
-      "totalReports": 2204
+      "totalReports": 2208
     }
   },
   {
@@ -346,7 +346,7 @@
       "bestReportedTier": "platinum",
       "score": 0.81,
       "confidence": "strong",
-      "totalReports": 366
+      "totalReports": 367
     }
   },
   {
@@ -391,7 +391,7 @@
       "bestReportedTier": "platinum",
       "score": 0.82,
       "confidence": "strong",
-      "totalReports": 822
+      "totalReports": 823
     }
   },
   {
@@ -434,7 +434,7 @@
       "bestReportedTier": "platinum",
       "score": 0.62,
       "confidence": "strong",
-      "totalReports": 749
+      "totalReports": 751
     }
   },
   {
@@ -479,7 +479,7 @@
       "bestReportedTier": "platinum",
       "score": 0.61,
       "confidence": "strong",
-      "totalReports": 910
+      "totalReports": 911
     }
   },
   {
@@ -523,7 +523,7 @@
       "bestReportedTier": "platinum",
       "score": 0.87,
       "confidence": "strong",
-      "totalReports": 1909
+      "totalReports": 1915
     }
   },
   {
@@ -608,7 +608,7 @@
       "bestReportedTier": "platinum",
       "score": 0.72,
       "confidence": "strong",
-      "totalReports": 2290
+      "totalReports": 2291
     }
   },
   {
@@ -650,7 +650,7 @@
       "bestReportedTier": "platinum",
       "score": 0.52,
       "confidence": "strong",
-      "totalReports": 1795
+      "totalReports": 1796
     }
   },
   {
@@ -908,7 +908,7 @@
       "bestReportedTier": "platinum",
       "score": 0.82,
       "confidence": "strong",
-      "totalReports": 1790
+      "totalReports": 1791
     }
   },
   {
@@ -953,7 +953,7 @@
       "bestReportedTier": "platinum",
       "score": 0.82,
       "confidence": "strong",
-      "totalReports": 1677
+      "totalReports": 1680
     }
   }
 ]

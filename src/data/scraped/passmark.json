@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-27T12:42:13.505Z",
+  "scrapedAt": "2026-12-28T15:39:18.840Z",
   "count": 547,
   "entries": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "name": "RTX PRO 6000 Blackwell Workstation Edition",
-      "dx12": 152,
+      "dx12": 153,
       "dx11": 333
     },
     {
@@ -90,6 +90,11 @@
       "dx11": 186
     },
     {
+      "name": "RTX PRO 4500 Blackwell",
+      "dx12": 123,
+      "dx11": 310
+    },
+    {
       "name": "GeForce RTX 5090 D v2",
       "dx12": 121,
       "dx11": 340
@@ -98,11 +103,6 @@
       "name": "GeForce RTX 3090 Ti",
       "dx12": 121,
       "dx11": 237
-    },
-    {
-      "name": "RTX PRO 4500 Blackwell",
-      "dx12": 121,
-      "dx11": 311
     },
     {
       "name": "GeForce RTX 4070 Ti SUPER",
@@ -337,7 +337,7 @@
     {
       "name": "GeForce RTX 5070 Laptop GPU",
       "dx12": 92,
-      "dx11": 185
+      "dx11": 184
     },
     {
       "name": "Radeon AI PRO R9700S",
@@ -475,14 +475,14 @@
       "dx11": 185
     },
     {
-      "name": "RTX 3500 Ada Generation Embedded GPU",
-      "dx12": 83,
-      "dx11": 229
-    },
-    {
       "name": "RTX PRO 2000 Blackwell",
       "dx12": 83,
       "dx11": 170
+    },
+    {
+      "name": "RTX 3500 Ada Generation Embedded GPU",
+      "dx12": 83,
+      "dx11": 229
     },
     {
       "name": "GeForce RTX 2080 Ti",
@@ -751,7 +751,7 @@
     {
       "name": "Intel Arc B570",
       "dx12": 71,
-      "dx11": 111
+      "dx11": 110
     },
     {
       "name": "GeForce RTX 3070 Ti Laptop GPU",
@@ -830,7 +830,7 @@
     },
     {
       "name": "Radeon RX 7600 XT",
-      "dx12": 67,
+      "dx12": 68,
       "dx11": 168
     },
     {
@@ -915,7 +915,7 @@
     {
       "name": "GeForce RTX 5050 Laptop GPU",
       "dx12": 65,
-      "dx11": 125
+      "dx11": 126
     },
     {
       "name": "Radeon RX 7600M XT",
@@ -1176,14 +1176,14 @@
       "dx11": 172
     },
     {
-      "name": "Quadro RTX 5000 (Mobile)",
-      "dx12": 56,
-      "dx11": 121
-    },
-    {
       "name": "Radeon RX 9060 XT 8GB",
       "dx12": 56,
       "dx11": 186
+    },
+    {
+      "name": "Quadro RTX 5000 (Mobile)",
+      "dx12": 56,
+      "dx11": 121
     },
     {
       "name": "MrIdd Device",
@@ -1535,14 +1535,14 @@
       "dx11": 83
     },
     {
-      "name": "GeForce RTX 3050 A Laptop GPU",
-      "dx12": 46,
-      "dx11": 89
-    },
-    {
       "name": "Radeon PRO W7500",
       "dx12": 46,
       "dx11": 125
+    },
+    {
+      "name": "GeForce RTX 3050 A Laptop GPU",
+      "dx12": 46,
+      "dx11": 89
     },
     {
       "name": "GeForce RTX 3050 4GB Laptop GPU",
@@ -1648,14 +1648,14 @@
       "dx11": 78
     },
     {
-      "name": "Quadro RTX 3000",
-      "dx12": 43,
-      "dx11": 83
-    },
-    {
       "name": "Radeon RX 6550M",
       "dx12": 43,
       "dx11": 78
+    },
+    {
+      "name": "Quadro RTX 3000",
+      "dx12": 43,
+      "dx11": 83
     },
     {
       "name": "Radeon RX 580",
@@ -1928,13 +1928,13 @@
       "dx11": 72
     },
     {
-      "name": "A10-8Q",
-      "dx12": 36
-    },
-    {
       "name": "Quadro P3200",
       "dx12": 36,
       "dx11": 59
+    },
+    {
+      "name": "A10-8Q",
+      "dx12": 36
     },
     {
       "name": "GRID RTX6000-8Q",
@@ -1985,14 +1985,14 @@
       "dx12": 35
     },
     {
-      "name": "Quadro P2200",
-      "dx12": 35,
-      "dx11": 69
-    },
-    {
       "name": "Quadro RTX 3000 with Max-Q Design",
       "dx12": 35,
       "dx11": 66
+    },
+    {
+      "name": "Quadro P2200",
+      "dx12": 35,
+      "dx11": 69
     },
     {
       "name": "Ryzen 9 4900HS with Radeon Graphics",
@@ -2236,13 +2236,13 @@
       "dx11": 71
     },
     {
-      "name": "Tesla K40c",
-      "dx12": 31
-    },
-    {
       "name": "GeForce GTX 1060 with Max-Q Design",
       "dx12": 31,
       "dx11": 59
+    },
+    {
+      "name": "Tesla K40c",
+      "dx12": 31
     },
     {
       "name": "Intel Arc Pro 140T GPU",
