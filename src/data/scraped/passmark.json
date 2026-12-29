@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-28T15:39:18.840Z",
+  "scrapedAt": "2026-12-29T14:36:06.505Z",
   "count": 547,
   "entries": [
     {
@@ -185,14 +185,14 @@
       "dx11": 248
     },
     {
-      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
-      "dx12": 110,
-      "dx11": 286
-    },
-    {
       "name": "Insignia USB3.0 to dual HDMI Adapter",
       "dx12": 109,
       "dx11": 295
+    },
+    {
+      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "dx12": 109,
+      "dx11": 284
     },
     {
       "name": "GeForce RTX 3090",
@@ -286,7 +286,7 @@
     },
     {
       "name": "Radeon RX 7800 XT",
-      "dx12": 96,
+      "dx12": 97,
       "dx11": 250
     },
     {
@@ -370,14 +370,14 @@
       "dx11": 211
     },
     {
-      "name": "RTX 4500 Ada Generation",
-      "dx12": 89,
-      "dx11": 260
-    },
-    {
       "name": "GeForce RTX 5060 Ti 16GB",
       "dx12": 89,
       "dx11": 218
+    },
+    {
+      "name": "RTX 4500 Ada Generation",
+      "dx12": 89,
+      "dx11": 260
     },
     {
       "name": "GeForce RTX 4060 Ti 16GB",
@@ -704,14 +704,14 @@
       "dx11": 155
     },
     {
-      "name": "RTX A4000",
-      "dx12": 72,
-      "dx11": 156
-    },
-    {
       "name": "RTX6000-Ada-6Q",
       "dx12": 72,
       "dx11": 276
+    },
+    {
+      "name": "RTX A4000",
+      "dx12": 72,
+      "dx11": 156
     },
     {
       "name": "RTX 2000 Ada Generation",
@@ -915,7 +915,7 @@
     {
       "name": "GeForce RTX 5050 Laptop GPU",
       "dx12": 65,
-      "dx11": 126
+      "dx11": 125
     },
     {
       "name": "Radeon RX 7600M XT",
@@ -1352,7 +1352,7 @@
     {
       "name": "RTX A1000",
       "dx12": 51,
-      "dx11": 71
+      "dx11": 72
     },
     {
       "name": "Intel Arc Pro B370 GPU",
@@ -2151,13 +2151,13 @@
       "dx11": 72
     },
     {
-      "name": "Quadro T2000 with Max-Q Design",
-      "dx12": 32,
-      "dx11": 53
-    },
-    {
       "name": "Radeon R9 380",
       "dx12": 32
+    },
+    {
+      "name": "Quadro T2000 with Max-Q Design",
+      "dx12": 32,
+      "dx11": 52
     },
     {
       "name": "NVIDIA T600 Laptop GPU",
