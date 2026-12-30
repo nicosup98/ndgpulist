@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-29T14:36:06.505Z",
+  "scrapedAt": "2026-12-30T13:42:35.049Z",
   "count": 547,
   "entries": [
     {
@@ -111,7 +111,7 @@
     },
     {
       "name": "RTX PRO 4000 Blackwell SFF Edition",
-      "dx12": 118,
+      "dx12": 119,
       "dx11": 211
     },
     {
@@ -185,14 +185,14 @@
       "dx11": 248
     },
     {
+      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "dx12": 110,
+      "dx11": 284
+    },
+    {
       "name": "Insignia USB3.0 to dual HDMI Adapter",
       "dx12": 109,
       "dx11": 295
-    },
-    {
-      "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
-      "dx12": 109,
-      "dx11": 284
     },
     {
       "name": "GeForce RTX 3090",
@@ -336,7 +336,7 @@
     },
     {
       "name": "GeForce RTX 5070 Laptop GPU",
-      "dx12": 92,
+      "dx12": 91,
       "dx11": 184
     },
     {
@@ -475,14 +475,14 @@
       "dx11": 185
     },
     {
-      "name": "RTX PRO 2000 Blackwell",
-      "dx12": 83,
-      "dx11": 170
-    },
-    {
       "name": "RTX 3500 Ada Generation Embedded GPU",
       "dx12": 83,
       "dx11": 229
+    },
+    {
+      "name": "RTX PRO 2000 Blackwell",
+      "dx12": 83,
+      "dx11": 170
     },
     {
       "name": "GeForce RTX 2080 Ti",
@@ -1305,14 +1305,14 @@
       "dx11": 93
     },
     {
-      "name": "RTX A2000 8GB Laptop GPU",
-      "dx12": 52,
-      "dx11": 70
-    },
-    {
       "name": "Tesla P100-PCIE-12GB",
       "dx12": 52,
       "dx11": 92
+    },
+    {
+      "name": "RTX A2000 8GB Laptop GPU",
+      "dx12": 52,
+      "dx11": 70
     },
     {
       "name": "RTX 500 Ada Generation Laptop GPU",
@@ -2128,13 +2128,13 @@
       "dx11": 73
     },
     {
-      "name": "GRID RTX6000P-6Q",
-      "dx12": 33
-    },
-    {
       "name": "Radeon RX 6500M",
       "dx12": 33,
       "dx11": 68
+    },
+    {
+      "name": "GRID RTX6000P-6Q",
+      "dx12": 33
     },
     {
       "name": "Radeon RX Vega M GH",
@@ -2200,7 +2200,7 @@
     {
       "name": "Radeon RX 9050",
       "dx12": 31,
-      "dx11": 111
+      "dx11": 112
     },
     {
       "name": "L4-12Q",
