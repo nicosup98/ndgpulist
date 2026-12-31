@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-30T13:42:35.049Z",
+  "scrapedAt": "2026-12-31T13:56:00.486Z",
   "count": 547,
   "entries": [
     {
@@ -180,14 +180,14 @@
       "dx11": 270
     },
     {
-      "name": "RTX PRO 5000 Blackwell Generation Laptop GPU",
-      "dx12": 110,
-      "dx11": 248
-    },
-    {
       "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
       "dx12": 110,
       "dx11": 284
+    },
+    {
+      "name": "RTX PRO 5000 Blackwell Generation Laptop GPU",
+      "dx12": 110,
+      "dx11": 248
     },
     {
       "name": "Insignia USB3.0 to dual HDMI Adapter",
@@ -220,14 +220,14 @@
       "dx11": 257
     },
     {
-      "name": "RTX PRO 4000 Blackwell Generation Laptop GPU",
-      "dx12": 106,
-      "dx11": 224
-    },
-    {
       "name": "GeForce RTX 5070",
       "dx12": 106,
       "dx11": 279
+    },
+    {
+      "name": "RTX PRO 4000 Blackwell Generation Laptop GPU",
+      "dx12": 106,
+      "dx11": 224
     },
     {
       "name": "GeForce RTX 4070",
@@ -255,14 +255,14 @@
       "dx11": 152
     },
     {
-      "name": "GeForce RTX 3080",
-      "dx12": 99,
-      "dx11": 207
-    },
-    {
       "name": "RTX 5000 Ada Generation Laptop GPU",
       "dx12": 99,
       "dx11": 230
+    },
+    {
+      "name": "GeForce RTX 3080",
+      "dx12": 99,
+      "dx11": 207
     },
     {
       "name": "JMJWOA-Generic-GPU",
@@ -337,7 +337,7 @@
     {
       "name": "GeForce RTX 5070 Laptop GPU",
       "dx12": 91,
-      "dx11": 184
+      "dx11": 185
     },
     {
       "name": "Radeon AI PRO R9700S",
@@ -526,7 +526,7 @@
     {
       "name": "RTX Spark N1X",
       "dx12": 80,
-      "dx11": 177
+      "dx11": 176
     },
     {
       "name": "Radeon RX 6850M XT",
@@ -859,13 +859,13 @@
       "dx11": 97
     },
     {
-      "name": "L40S-2B",
-      "dx12": 66
-    },
-    {
       "name": "GeForce RTX 3060 8GB",
       "dx12": 66,
       "dx11": 107
+    },
+    {
+      "name": "L40S-2B",
+      "dx12": 66
     },
     {
       "name": "GeForce GTX 1080 Ti",
@@ -1111,14 +1111,14 @@
       "dx11": 185
     },
     {
-      "name": "Radeon RX 9070 GRE",
-      "dx12": 58,
-      "dx11": 246
-    },
-    {
       "name": "GeForce RTX 3060 Laptop GPU",
       "dx12": 58,
       "dx11": 109
+    },
+    {
+      "name": "Radeon RX 9070 GRE",
+      "dx12": 58,
+      "dx11": 246
     },
     {
       "name": "Radeon RX 6700S",
@@ -1176,14 +1176,14 @@
       "dx11": 172
     },
     {
-      "name": "Radeon RX 9060 XT 8GB",
-      "dx12": 56,
-      "dx11": 186
-    },
-    {
       "name": "Quadro RTX 5000 (Mobile)",
       "dx12": 56,
       "dx11": 121
+    },
+    {
+      "name": "Radeon RX 9060 XT 8GB",
+      "dx12": 56,
+      "dx11": 186
     },
     {
       "name": "MrIdd Device",
@@ -1580,6 +1580,11 @@
       "dx11": 73
     },
     {
+      "name": "Intel Arc B370 GPU",
+      "dx12": 45,
+      "dx11": 65
+    },
+    {
       "name": "L4-8Q",
       "dx12": 45
     },
@@ -1587,11 +1592,6 @@
       "name": "nVidia L40S-4Q",
       "dx12": 45,
       "dx11": 64
-    },
-    {
-      "name": "Intel Arc B370 GPU",
-      "dx12": 45,
-      "dx11": 65
     },
     {
       "name": "Quadro P5000",
@@ -2245,13 +2245,13 @@
       "dx12": 31
     },
     {
-      "name": "Intel Arc Pro 140T GPU",
-      "dx12": 31
-    },
-    {
       "name": "Radeon RX 6400",
       "dx12": 31,
       "dx11": 70
+    },
+    {
+      "name": "Intel Arc Pro 140T GPU",
+      "dx12": 31
     },
     {
       "name": "GeForce MX570",
