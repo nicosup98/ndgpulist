@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2026-12-31T13:56:00.486Z",
+  "scrapedAt": "2027-01-01T14:32:30.315Z",
   "count": 547,
   "entries": [
     {
@@ -337,7 +337,7 @@
     {
       "name": "GeForce RTX 5070 Laptop GPU",
       "dx12": 91,
-      "dx11": 185
+      "dx11": 184
     },
     {
       "name": "Radeon AI PRO R9700S",
@@ -1009,7 +1009,7 @@
     },
     {
       "name": "RTX A4000 Laptop GPU",
-      "dx12": 61,
+      "dx12": 62,
       "dx11": 129
     },
     {
@@ -1282,7 +1282,7 @@
     {
       "name": "GeForce GTX 1070 Ti",
       "dx12": 53,
-      "dx11": 106
+      "dx11": 107
     },
     {
       "name": "RTX A1000 6GB Laptop GPU",
@@ -2084,14 +2084,14 @@
       "dx11": 56
     },
     {
-      "name": "GeForce GTX 1650 Ti",
-      "dx12": 33,
-      "dx11": 61
-    },
-    {
       "name": "Red Hat VirtIO GPU 3D controller",
       "dx12": 33,
       "dx11": 51
+    },
+    {
+      "name": "GeForce GTX 1650 Ti",
+      "dx12": 33,
+      "dx11": 61
     },
     {
       "name": "Radeon R9 380X",
