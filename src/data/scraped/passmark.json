@@ -6,7 +6,7 @@
     "https://www.videocardbenchmark.net/directx-11.html"
   ],
   "unit": "FPS (PassMark DirectX 12 / DirectX 11 Benchmark)",
-  "scrapedAt": "2027-01-01T14:32:30.315Z",
+  "scrapedAt": "2027-01-02T13:03:16.498Z",
   "count": 547,
   "entries": [
     {
@@ -340,14 +340,14 @@
       "dx11": 184
     },
     {
-      "name": "Radeon AI PRO R9700S",
-      "dx12": 91,
-      "dx11": 317
-    },
-    {
       "name": "RTX A5000",
       "dx12": 91,
       "dx11": 186
+    },
+    {
+      "name": "Radeon AI PRO R9700S",
+      "dx12": 91,
+      "dx11": 317
     },
     {
       "name": "SMI USB Display",
@@ -1057,14 +1057,14 @@
       "dx11": 138
     },
     {
-      "name": "GeForce RTX 3050 8GB",
-      "dx12": 59,
-      "dx11": 90
-    },
-    {
       "name": "Radeon Pro WX 9100",
       "dx12": 59,
       "dx11": 72
+    },
+    {
+      "name": "GeForce RTX 3050 8GB",
+      "dx12": 59,
+      "dx11": 90
     },
     {
       "name": "Radeon RX 6650M",
@@ -1191,14 +1191,14 @@
       "dx11": 271
     },
     {
-      "name": "Net Control 2 Video Hook Driver VHM",
-      "dx12": 56,
-      "dx11": 172
-    },
-    {
       "name": "GeForce GTX 1080",
       "dx12": 56,
       "dx11": 125
+    },
+    {
+      "name": "Net Control 2 Video Hook Driver VHM",
+      "dx12": 56,
+      "dx11": 172
     },
     {
       "name": "RTX A2000",
@@ -1873,14 +1873,14 @@
       "dx11": 120
     },
     {
-      "name": "Radeon R9 290",
-      "dx12": 37,
-      "dx11": 50
-    },
-    {
       "name": "Tesla T4",
       "dx12": 37,
       "dx11": 49
+    },
+    {
+      "name": "Radeon R9 290",
+      "dx12": 37,
+      "dx11": 50
     },
     {
       "name": "Radeon RX 5500",
